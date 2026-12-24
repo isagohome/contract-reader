@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- The browser itself blocks every network request from this page. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '%%HASH%%'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contract Reader</title>
+<style>%%CSS%%</style>
+</head>
+<body>
+%%ICONS%%
+<div class="m-app">
+<aside class="m-rail">
+  <button id="home" class="m-brand" type="button"><span class="m-tile"><svg class="m-icon" aria-hidden="true"><use href="#i-file"/></svg></span><span><small>Plain English</small><b>Contract Reader</b></span></button>
+  <nav id="menu" class="m-group" aria-label="Menu"></nav>
+  <div class="m-user"><span class="m-tile on"><svg class="m-icon" aria-hidden="true"><use href="#i-lock"/></svg></span><span><b>Private</b><small>Stays on this device</small></span></div>
+</aside>
+<main id="main" class="m-main" tabindex="-1">
+  <div class="m-top">
+    <div class="m-crumbs"><span>Contracts</span><svg class="m-icon" aria-hidden="true"><use href="#i-chevron"/></svg><b id="docname">Open a contract</b></div>
+    <label id="find" class="m-search" hidden><svg class="m-icon" aria-hidden="true"><use href="#i-search"/></svg><span class="m-sr">Search the contract</span><input id="search" type="search" placeholder="Search the contract"><span class="m-keys"><kbd id="mod">Ctrl</kbd><kbd>K</kbd></span></label>
+    <button id="theme" class="m-btn icon" type="button" aria-label="Dark colors" aria-pressed="false"><svg class="m-icon" aria-hidden="true"><use href="#i-theme"/></svg></button>
+  </div>
+
+  <div id="start" class="m-page">
+    <div class="m-title"><h1>Read your contract in plain English</h1><button id="sample" class="m-btn" type="button">Try an example lease</button></div>
+    <p class="lead">Open a contract to see what it says, what to watch out for, and what to ask before you sign. It is read on this device and never sent anywhere.</p>
+    <p id="error" class="m-notice bad" role="alert" hidden></p>
+    <div class="two">
+      <section class="m-tray">
+        <div class="m-head"><h2 class="m-label">Choose a file</h2></div>
+        <div class="m-well flush"><label id="drop" class="m-drop" for="file"><div>
+          <svg class="m-icon" aria-hidden="true"><use href="#i-upload"/></svg>
+          <strong>Choose a contract</strong>
+          <span class="m-muted">or drop a PDF, Word (.docx) or text file here</span>
+          <input id="file" class="m-sr" type="file" accept=".pdf,.docx,.txt,.md,text/plain,application/pdf">
+        </div></label></div>
+      </section>
+      <section class="m-tray">
+        <div class="m-head"><h2 class="m-label"><label for="paste">Or paste the text</label></h2></div>
+        <div class="m-well pastebox"><textarea id="paste" class="m-input" rows="9" spellcheck="false" placeholder="Paste the full contract here"></textarea><button id="go" class="m-btn primary" type="button">Read pasted text</button></div>
+      </section>
+    </div>
+    <p class="fine">Contract Reader follows fixed rules written by people. On business deals, a word-matching model that runs on this device adds a few hints, marked as guesses, and tones down warnings that do not seem to fit. No online AI service is used. It can miss things or get them wrong, and it is not legal advice. For anything expensive or hard to undo, ask a lawyer or a free legal aid service.</p>
+  </div>
+
+  <div id="result" class="m-page" hidden></div>
+</main>
+</div>
+<noscript><p>Contract Reader needs JavaScript turned on. It still never connects to the internet.</p></noscript>
+<script>%%JS%%</script>
+</body>
+</html>

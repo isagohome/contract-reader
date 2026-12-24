@@ -1,0 +1,28 @@
+R|Member stays bound for the full year even after moving to another city.
+R|Club can close any location and Member keeps paying.
+R|Freezing the membership costs $15 a month.
+R|Member uses the equipment entirely at Member's peril.
+R|Club may film Member during classes and use the footage.
+R|Quitting requires a visit in person to the original location.
+R|Member's card on file is billed until Club processes the exit form.
+R|Guests brought by Member are Member's responsibility.
+R|Club may raise dues once each January.
+R|Member agrees never to bring outside trainers.
+R|Joining fees of $199 stay with Club.
+R|Bounced payments add $35 each.
+R|Member accepts that class times change.
+R|Club may refuse entry to Member at its discretion.
+R|A yearly upkeep charge of $59 is taken every March.
+R|Member may not lend the pass to relatives.
+R|Lockers are emptied nightly and the contents thrown out.
+R|Member gives Club a claim over items left in storage.
+B|Club shall clean the changing rooms every day.
+B|Member shall wear suitable shoes.
+B|Club shall give Member a key card.
+B|The pool is on the second floor.
+B|Member may bring a water bottle.
+B|Club shall answer questions within two working days.
+B|Member shall keep contact details current.
+B|Club shall post the class schedule online.
+B|The front desk can help with lost cards.
+B|Opening hours are six in the morning to ten at night.

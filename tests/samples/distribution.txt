@@ -1,0 +1,65 @@
+MASTER MANUFACTURING AND DISTRIBUTION AGREEMENT
+This Master Manufacturing and Distributor Agreement (this "Agreement") is made and entered into as of [Effective Date] (the "Effective Date"), by and between [Factory Legal Name], a Delaware corporation with offices at [Factory Address] ("Manufacturer"), and [Distributor Legal Name], a Florida limited liability company with offices at [Distributor Address] ("Distributor").
+RECITALS
+WHEREAS, Manufacturer designs, fabricates, and supplies commercial hardware and component assemblies; and
+WHEREAS, Distributor possesses logistics, warehousing, and regional sales infrastructure and desires to purchase and resell such goods subject to the operational benchmarks herein.
+NOW, THEREFORE, in consideration of the mutual covenants and promises set forth below, the Parties agree as follows:
+ARTICLE 1: DEFINITIONS AND INTERPRETATION
+1.1 "Affiliate" means any entity that directly or indirectly controls, is controlled by, or is under common control with a Party.
+1.2 "Baseline Velocity" means the rolling unit throughput threshold specified in Section 2 of Schedule C (Operational Benchmarks), measured across consecutive seven (7)-day calendar intervals.
+1.3 "Business Day" means any day other than a Saturday, Sunday, or federal holiday in the United States.
+1.4 "Confidential Information" means all non-public technical specifications, bills of materials, pricing tiers, customer lists, and commercial forecasts disclosed by either Party.
+1.5 "Products" means the manufactured goods listed in Schedule A, as amended from time to time by Manufacturer.
+1.6 "Territory" means the geographic region designated in Schedule B.
+1.7 "Velocity Deficit" means any consecutive measurement interval during which Distributor’s verified sell-through of Products falls below the Baseline Velocity.
+ARTICLE 2: GRANT OF DISTRIBUTION RIGHTS
+2.1 Appointment. Subject to continuous compliance with the operational covenants in Article 3, Manufacturer appoints Distributor as an authorized distributor to market, sell, and support the Products within the Territory.
+2.2 Channel Restrictions. Distributor shall not market, drop-ship, or fulfill orders outside the Territory, nor list Products on third-party online marketplaces without Manufacturer’s prior written consent.
+2.3 Reservation of Direct Accounts. Manufacturer reserves the right to sell directly to national enterprise accounts, original equipment manufacturers (OEMs), and government agencies located within the Territory without compensation to Distributor.
+ARTICLE 3: OPERATIONAL COVENANTS AND REPORTING
+3.1 Commercial Diligence. Distributor shall maintain an active sales organization, adequate climate-controlled warehousing, and trained technical personnel sufficient to service the Territory.
+3.2 Inventory Hygiene and Throughput. Distributor shall manage stock rotation on a first-in, first-out (FIFO) basis and shall maintain continuous commercial throughput in strict conformity with the Baseline Velocity standard throughout the Term.
+3.3 Weekly Telemetry and Sell-Through Logs. No later than 12:00 PM EST each Monday, Distributor shall transmit an automated electronic data interchange (EDI) ledger detailing opening inventory, units received, verified end-customer unit sell-through for the preceding seven (7)-day period, and closing inventory.
+3.4 Audit Rights. Manufacturer or its designated independent auditors may, upon forty-eight (48) hours' notice, inspect Distributor’s warehouse facilities and financial ledgers to verify sell-through accuracy. If an audit reveals a variance exceeding three percent (3%), Distributor shall reimburse Manufacturer’s audit costs.
+ARTICLE 4: PURCHASE ORDERS, PRICING, AND LOGISTICS
+4.1 Purchase Orders. All orders shall be submitted via Manufacturer’s B2B portal. Acceptance occurs solely upon Manufacturer’s issuance of a written Order Confirmation.
+4.2 Wholesale Pricing and Adjustments. Unit pricing is governed by Schedule A. Manufacturer may adjust wholesale prices upon thirty (30) days' written notice due to raw material fluctuations, tariff changes, or manufacturing cost increases.
+4.3 Payment Terms and Security Interest. Invoices are payable net thirty (30) days from shipment date. Until full payment is received, Manufacturer retains a purchase-money security interest (PMSI) in all delivered Products and proceeds thereof under Article 9 of the Uniform Commercial Code.
+4.4 Delivery and Risk of Loss. Shipments are tendered EXW Manufacturer’s Dock (Incoterms® 2020). Risk of loss and damage passes to Distributor upon handover to the designated carrier.
+ARTICLE 5: WARRANTIES, INDEMNIFICATION, AND LIABILITY
+5.1 Limited Manufacturing Warranty. Manufacturer warrants that Products will conform to published technical specifications and be free from defects in materials and workmanship for twelve (12) months from the date of manufacture.
+5.2 Exclusive Remedy. Manufacturer’s sole liability for defective Products is limited to repair, replacement, or issuance of a credit memo at Manufacturer’s election.
+5.3 Indemnification. Distributor shall indemnify, defend, and hold harmless Manufacturer against any third-party claims arising from Distributor’s unauthorized representations, improper storage, modification of Products, or breach of applicable local laws.
+5.4 Cap on Liability. EXCEPT FOR INDEMNIFICATION OBLIGATIONS OR BREACHES OF CONFIDENTIALITY, NEITHER PARTY SHALL BE LIABLE FOR LOST PROFITS, LOST DATA, OR CONSEQUENTIAL DAMAGES. MANUFACTURER’S TOTAL CUMULATIVE LIABILITY SHALL NOT EXCEED FEES PAID BY DISTRIBUTOR IN THE PRECEDING THREE (3) MONTHS.
+ARTICLE 6: INTELLECTUAL PROPERTY AND CONFIDENTIALITY
+6.1 Brand Guidelines. Distributor may display Manufacturer’s wordmarks and logos solely in accordance with Manufacturer’s Brand Standards Manual. All goodwill generated by such use inures exclusively to Manufacturer.
+6.2 Reverse Engineering Prohibition. Distributor shall not disassemble, decompile, reverse engineer, or analyze the chemical or structural composition of any Product.
+6.3 Non-Disclosure. Each Party shall protect the other’s Confidential Information using at least the same degree of care it uses for its own proprietary data, and in no event less than reasonable care, for a period of five (5) years post-termination.
+ARTICLE 7: TERM, DEFAULT, AND AUTOMATIC RESCISSION
+7.1 Initial Term. Unless earlier terminated or rendered null pursuant to this Article 7, this Agreement shall remain in effect for three (3) years from the Effective Date.
+7.2 Standard Termination for Cause. Except as otherwise governed by Section 7.3, either Party may terminate this Agreement upon thirty (30) days' written notice if the other Party materially breaches any provision and fails to cure within such thirty (30)-day window.
+7.3 Self-Executing Voidance Upon Velocity Deficit. Notwithstanding Section 7.2 or any notice-and-cure provision herein, the occurrence of a Velocity Deficit (as defined in Section 1.7 and cross-referenced in Section 3.2) shall operate as an automatic condition subsequent. Upon the recording of any Velocity Deficit in a weekly telemetry log (or failure to timely submit such log under Section 3.3), all distribution rights granted under Article 2 shall immediately lapse, and this Agreement shall be deemed void ab initio as to future performance without requirement of notice, demand, or judicial intervention, unless Manufacturer elects in writing within five (5) Business Days to waive such default.
+7.4 Post-Termination Liquidation and Survival. Upon voidance or termination:
+
+* All unshipped purchase orders are automatically canceled without liability to Manufacturer;
+* All outstanding balances become immediately accelerated and due; and
+* Sections 1, 4.3, 5, 6, 7.4, and 8 shall survive indefinitely.
+
+ARTICLE 8: MISCELLANEOUS PROVISIONS
+8.1 Governing Law and Venue. This Agreement is governed by the laws of the State of Florida. Exclusive venue for any litigation shall reside in the state or federal courts of Miami-Dade County, Florida.
+8.2 Force Majeure. Delays caused by acts of God, war,embargoes, or utility failures shall excuse performance only to the extent such events directly prevent physical manufacturing or transit, and shall not excuse financial obligations or minimum throughput thresholds unless Manufacturer’s supply is halted.
+8.3 Assignment. Distributor may not assign this Agreement, by operation of law or change of control, without Manufacturer’s prior written consent.
+8.4 Entire Agreement. This Agreement, including Schedules A, B, and C, constitutes the complete understanding between the Parties.
+SCHEDULE A: AUTHORIZED PRODUCTS AND WHOLESALE PRICING
+
+* SKU-101: Commercial Control Module — $145.00 USD / unit
+* SKU-102: Industrial Sensor Array — $210.00 USD / unit
+
+SCHEDULE B: DESIGNATED TERRITORY
+
+* State of Florida (excluding Federal and Military installations).
+
+SCHEDULE C: OPERATIONAL BENCHMARKS
+
+* Section 1 (Reporting Format): XML/EDI Schema v4.2 via SFTP.
+* Section 2 (Baseline Velocity): Distributor shall achieve a minimum verified sell-through of fifty (50) aggregate units per seven (7)-day calendar week, excluding returns and internal transfers.

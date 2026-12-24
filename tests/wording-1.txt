@@ -1,0 +1,40 @@
+R|Upon expiry, the engagement rolls over for a further twenty-four months unless Customer objects in time.
+R|Silence by Customer following receipt of revised rates constitutes acceptance.
+R|Provider may revise the rate card quarterly by posting it to the portal.
+R|Customer forfeits any unused credits at the end of each month.
+R|Should Customer miss a single installment, the whole sum outstanding falls due at once.
+R|Customer shall not contest the validity of any invoice after ten days.
+R|Any dispute shall be heard exclusively by an arbitrator selected by Provider.
+R|Provider shall own all improvements, suggestions and materials that Customer creates while using the service.
+R|Customer consents to Provider contacting its clients for marketing purposes.
+R|Provider is entitled to suspend access the moment a payment is late.
+R|Customer remains responsible for all charges through the end of the term even if it stops using the service.
+R|Customer agrees to refrain from engaging a competing vendor for three years.
+R|Provider's records shall be conclusive evidence of the amounts owed.
+R|Customer shall bear all losses howsoever caused, including those resulting from Provider's negligence.
+R|The deposit shall be retained by Provider if Customer withdraws for whatever reason.
+R|Provider may set off amounts owed against any account Customer holds.
+R|Charges escalate by nine percent on each anniversary.
+R|Customer authorizes Provider to enter judgment against it for unpaid sums.
+R|Customer's guarantors shall be answerable for every obligation without cap.
+R|Provider may hand over its obligations to any third party without telling Customer.
+R|Reactivation after suspension costs $450.
+R|Customer must purchase all replacement parts from Provider alone.
+R|Claims not brought within sixty days are barred.
+R|Provider may dispose of Customer's belongings left behind after seven days.
+B|Provider shall send invoices to the address listed above.
+B|Customer may contact support by telephone on weekdays.
+B|This Agreement is written in English.
+B|Provider shall perform the services in a professional manner.
+B|Customer shall provide a current mailing address.
+B|Headings are for convenience only.
+B|Each party shall comply with applicable law.
+B|The kickoff meeting takes place at Customer's office.
+B|Provider shall give Customer a monthly status report.
+B|Customer shall pay each invoice within thirty days.
+B|The parties may amend this Agreement in a signed writing.
+B|Provider shall assign a project manager to the account.
+B|Customer may request training materials.
+B|Provider shall keep Customer Data confidential.
+B|Work starts on March 1, 2027.
+B|Provider shall maintain insurance during the project.

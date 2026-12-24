@@ -1,0 +1,91 @@
+# Tenant|Landlord
+R|Tenant shall reimburse Landlord for the cost of any repair under $150, regardless of the cause.
+R|If Tenant vacates before the end of the term, Tenant remains liable for rent until the unit is re-rented.
+R|Landlord may show the unit to prospective tenants during the last sixty days without prior notice.
+R|Any personal property left in the unit after move-out will be considered abandoned and may be disposed of by Landlord.
+R|Tenant shall pay a non-refundable cleaning fee of $300 at move-in.
+R|The security deposit will not accrue interest and may be applied to any amount Landlord considers owed.
+R|No overnight guest may stay longer than three nights in any month without Landlord's written permission.
+R|All tenants are jointly and severally liable for the full rent.
+R|Landlord is not responsible for interruptions of heat, water or electricity.
+R|Rent increases by five percent at each renewal.
+R|Tenant shall carry renter's insurance naming Landlord as an additional insured.
+R|Tenant shall have the carpets professionally cleaned at Tenant's expense upon moving out.
+R|A returned check will incur a $50 charge and Tenant must then pay by cashier's check.
+R|Landlord may enter the unit at any time to inspect it.
+R|If the building is sold, the new owner may end this lease on thirty days' notice.
+R|Tenant accepts the unit in its present condition and Landlord has made no promise to repair it.
+B|Rent is due on the first day of each month.
+B|Landlord shall return the deposit within twenty-one days after Tenant moves out.
+B|The unit includes one parking space and one storage locker.
+B|Landlord shall keep the heating system in working order.
+B|Landlord shall give twenty-four hours' notice before entering.
+B|The names of the occupants are listed on the first page.
+# Employee|Employer
+R|Employee may be required to work evenings, weekends and holidays without additional pay.
+R|Employer may change Employee's duties, schedule or place of work at any time.
+R|If Employee resigns within twelve months, Employee must repay the signing bonus in full.
+R|Employee shall repay training costs if Employee leaves within two years.
+R|Bonuses are paid at Employer's sole discretion and only to employees still employed on the payment date.
+R|Employer may deduct from final wages the value of any equipment not returned.
+R|Unused vacation days are not paid out when employment ends.
+R|Employee shall not work for any other business while employed here without written approval.
+R|Employer may monitor all email, messages and internet use on company devices.
+R|Employee agrees to submit to random drug testing at any time.
+R|Everything Employee creates during employment, including outside working hours, belongs to Employer.
+R|The first six months are a probation period during which employment may end without notice.
+R|For one year after leaving, Employee shall not contact any customer of Employer.
+R|Employee's position is exempt and no overtime will be paid.
+B|Employee receives fifteen days of paid vacation each year.
+B|Employer shall pay wages every second Friday.
+B|Employee reports to the store manager.
+B|Employer provides a laptop and a phone for work.
+B|The work week is Monday to Friday, nine to five.
+B|Employer pays eighty percent of the health insurance premium.
+# Member|Gym
+R|Membership may only be cancelled by certified mail received thirty days before the next billing date.
+R|An annual maintenance fee of $59 will be charged each January.
+R|Gym may change class times, facilities or opening hours without a refund.
+R|Member's dues continue even if Member does not use the facilities.
+R|Member agrees that Gym is not liable for any injury, even if caused by the negligence of its staff.
+R|Gym may use photographs or video of Member in its advertising.
+R|Gym may freeze or revoke a membership for any reason without a refund.
+R|If a payment is declined, Gym may try the card again and add a $25 service charge.
+R|After the promotional period the regular monthly rate applies automatically.
+R|Relocation is not grounds for cancellation.
+B|The gym is open from six in the morning until ten at night.
+B|Member receives one free session with a trainer.
+B|Towels are available at the front desk.
+B|Member may cancel within three days of signing for a full refund.
+# Borrower|Lender
+R|Lender may repossess the vehicle without notice if a payment is more than ten days late.
+R|Borrower remains liable for any balance left after the vehicle is sold.
+R|The annual percentage rate may increase to 29.99% after a missed payment.
+R|A prepayment fee equal to two percent of the remaining balance applies.
+R|A final balloon payment of $6,200 is due on the last payment date.
+R|Lender may sell this loan to another company without asking Borrower.
+R|Borrower authorizes automatic withdrawals from Borrower's bank account.
+R|Lender may install a device that disables the vehicle if a payment is missed.
+R|Borrower must buy credit insurance through Lender.
+R|Lender may report late payments to credit bureaus.
+B|Borrower will make thirty-six monthly payments of $210.
+B|Lender will send a statement each month.
+B|Borrower may pay the loan off early at no extra cost.
+B|Payments may be made online, by phone or by mail.
+# Client|Contractor
+R|A deposit of fifty percent is due at signing and is not refundable.
+R|Contractor may substitute materials of similar quality without Client's approval.
+R|The completion date is an estimate only and Contractor is not responsible for delays.
+R|Prices are subject to change if the cost of materials rises.
+R|Contractor may place a lien on the property if any invoice is unpaid.
+R|Any changes requested by Client will be billed at $95 per hour.
+R|If Client cancels less than fourteen days before the event, the full price is due.
+R|Contractor retains the copyright in all photographs and may publish them.
+R|Client must report any defect within five days or the work is considered accepted.
+R|Client is responsible for obtaining all permits and paying any fines.
+R|Contractor's total responsibility is limited to the amount paid by Client.
+B|Contractor will clean the work area at the end of each day.
+B|The project begins on May 4 and includes two coats of paint.
+B|Contractor carries liability insurance and will show proof on request.
+B|Contractor guarantees its work for two years and will fix defects at no charge.
+B|Client will provide access to water and power.

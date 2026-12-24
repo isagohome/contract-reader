@@ -1,0 +1,26 @@
+R|Consultant gets nothing until Company is happy with the report.
+R|Company may put its own name on Consultant's work.
+R|Consultant redoes any page Company dislikes, free of charge.
+R|Fees are owed only if Company wins the bid.
+R|Company can end the project overnight and keep the drafts.
+R|Consultant's templates become Company property once used.
+R|Consultant may not walk away before the final report.
+R|Late reports cut the fee by five percent per day.
+R|Consultant pays for its own travel, software and insurance.
+R|Company may take up to 120 days to settle a bill.
+R|Consultant answers for mistakes made by Company's staff.
+R|Consultant agrees not to mention the project to anyone, ever.
+R|Extra meetings are included in the fixed price.
+R|Company may hire someone else to finish and bill Consultant.
+R|Consultant shall be available at all hours.
+R|Payment follows approval by the board, which may be refused.
+B|Consultant shall write a report on store layouts.
+B|Company shall give Consultant access to the stores.
+B|Company shall pay each invoice within ten days.
+B|Consultant may work from home.
+B|The report is due on June 1, 2027.
+B|Company shall name a contact person.
+B|Consultant keeps ownership of its templates.
+B|Meetings take place on Tuesdays.
+B|Company shall reimburse approved travel costs.
+B|Consultant shall send drafts by email.

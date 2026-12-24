@@ -1,0 +1,33 @@
+MASTER SOFTWARE SUBSCRIPTION AGREEMENT
+This Master Software Subscription Agreement (this "Agreement") is entered into as of [Effective Date] by and between CloudCore Analytics, Inc., a Delaware corporation ("Provider"), and [Customer Legal Name] ("Customer").
+1. DEFINITIONS
+1.1 "Commitment Cycle" means the initial subscription period specified on the Order Form and each subsequent renewal interval governed by Section 8.2.
+1.2 "Indexation Factor" means the annual rate adjustment formula set forth in Exhibit B, Section 3.
+1.3 "Notice Window" means the mandatory non-renewal notification period occurring no fewer than ninety (90) days and no more than one hundred twenty (120) days prior to the expiration of a Commitment Cycle.
+2. ACCESS AND LICENSE GRANT
+2.1 Subscription Access. Subject to timely payment of all Fees, Provider grants Customer a non-exclusive, non-transferable right to access the CloudCore Platform during the Commitment Cycle solely for Customer’s internal business operations.
+2.2 Usage Telemetry. Provider may continuously monitor seat counts, API calls, and data ingestion volume to verify adherence to licensed tiers.
+3. FEES AND PAYMENT
+3.1 Subscription Fees. Customer shall pay the fees set forth in the initial Order Form. All fees are non-cancelable and non-refundable.
+3.2 Tier Re-Baselining. If Customer’s peak utilization exceeds its licensed tier on any three (3) days within a calendar quarter, Customer’s subscription shall automatically upgrade to the next highest enterprise tier for the remainder of the current Commitment Cycle and all subsequent cycles, billed retroactively to the first day of that quarter.
+4. DATA AND INTELLECTUAL PROPERTY
+4.1 Customer Data. Customer retains ownership of raw data uploaded to the Platform.
+4.2 Derived Insights License. Notwithstanding Section 4.1, Provider is granted an irrevocable, perpetual, royalty-free license to extract, aggregate, and commercialize behavioral patterns, workflow metadata, and algorithmic weights derived from Customer’s use of the Platform.
+5. WARRANTIES AND DISCLAIMERS
+5.1 Service Availability. Provider shall use commercially reasonable efforts to maintain Platform availability in accordance with its standard Service Level Policy.
+5.2 Disclaimer. EXCEPT AS EXPRESSLY STATED IN SECTION 5.1, THE PLATFORM IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED.
+6. LIMITATION OF LIABILITY
+6.1 Exclusion of Damages. NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES.
+6.2 Liability Cap. PROVIDER’S AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED ONE HUNDRED DOLLARS ($100.00). THIS CAP SHALL NOT APPLY TO CUSTOMER’S PAYMENT OBLIGATIONS OR INDEMNIFICATION DUTIES.
+7. INDEMNIFICATION
+7.1 Customer Indemnity. Customer shall defend and indemnify Provider against any claims, regulatory fines, or damages arising out of Customer Data or Customer’s breach of Section 2.
+8. TERM AND RENEWAL
+8.1 Initial Term. The initial Commitment Cycle is twelve (12) months from the Effective Date.
+8.2 Multi-Year Evergreen Conversion. Unless Customer delivers written notice of non-renewal via certified mail strictly within the Notice Window (Section 1.3), this Agreement shall automatically convert into a thirty-six (36)-month renewal Commitment Cycle, during which annual Fees shall compound automatically pursuant to the Indexation Factor (Section 1.2). Notice delivered outside the Notice Window—whether early or late—shall be deemed null and void.
+9. MISCELLANEOUS
+9.1 Governing Law. This Agreement is governed by the laws of the State of Delaware.
+EXHIBIT B: COMMERCIAL ADJUSTMENT SCHEDULE
+
+* Section 1 (Billing Currency): U.S. Dollars (USD).
+* Section 2 (Late Interest): 1.5% per month on overdue balances.
+* Section 3 (Indexation Factor): Upon each renewal Commitment Cycle, baseline annual fees shall increase by the greater of twelve percent (12%) or the Consumer Price Index (CPI-U) plus eight percent (8%), compounded annually.

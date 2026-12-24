@@ -1,0 +1,68 @@
+# Renter|Manager
+R|Renter is responsible for lawn care and snow removal at the property.
+R|Manager may charge a fee of $100 if Renter loses a key.
+R|If Renter pays late three times, Manager may end the lease.
+R|Renter must leave within five days after receiving a notice of unpaid rent.
+R|Manager may keep the deposit if Renter does not leave a forwarding address.
+R|Painting or hanging shelves without approval will result in charges.
+R|Manager does not guarantee the safety of the parking area and is not liable for theft from vehicles.
+R|Renter shall pay a share of the building's water bill based on the size of the unit.
+R|The lease will renew for another full year unless Renter objects in writing sixty days ahead.
+R|Renter agrees that Manager may share rental history with screening agencies.
+B|Manager will replace the refrigerator before the lease starts.
+B|Rent may be paid by check or bank transfer.
+B|Quiet hours are from ten at night until seven in the morning.
+B|Trash is collected on Tuesdays.
+# Driver|Fleet
+R|Driver pays for fuel, tolls, parking and traffic tickets.
+R|Fleet may lower the rate per mile with one week's notice.
+R|Driver must repay any advance immediately if the agreement ends.
+R|Fleet may block Driver's account without explanation.
+R|Fleet may hold back ten percent of each payment for three months.
+R|Driver is not entitled to benefits, holiday pay or sick pay.
+R|Driver may not drive for another delivery company.
+R|Damage to the van is deducted from Driver's pay.
+B|Fleet pays Driver every Thursday.
+B|Fleet will provide a uniform jacket.
+B|Driver may choose which days to work.
+# Patient|Clinic
+R|Patient is responsible for all charges not covered by insurance.
+R|Missed appointments without twenty-four hours' notice are billed at $80.
+R|Unpaid balances may be sent to a collection agency and Patient pays the collection costs.
+R|Clinic may share Patient's records with its business partners.
+R|Patient agrees not to post negative reviews about Clinic.
+R|Results are not guaranteed.
+B|Clinic will send a reminder the day before each visit.
+B|Patient may ask for a copy of the records at any time.
+B|The first visit lasts one hour.
+# Student|School
+R|Tuition is not refunded after the second week of classes.
+R|School may cancel a course if too few students enroll.
+R|Student must finish within eighteen months or pay to enroll again.
+R|School does not promise that Student will find a job.
+R|Student's certificate is withheld until all fees are paid.
+R|School may expel Student for conduct it finds inappropriate, and no money will be returned.
+B|Classes meet on Monday and Wednesday evenings.
+B|Books are included in the tuition.
+B|Student may move to a later class once at no charge.
+# Homeowner|Solar
+R|Homeowner signs up for twenty-five years.
+R|Payments rise by 2.9% every year.
+R|If Homeowner sells the house, the buyer must take over the agreement or Homeowner must pay the full remaining amount.
+R|Solar owns the panels and all tax credits.
+R|Estimated savings are not a promise.
+R|Homeowner must remove trees that shade the panels.
+R|Solar may enter the property whenever it finds it necessary.
+B|Solar will repair the panels at no cost.
+B|Homeowner may cancel within ten days without paying anything.
+B|Solar will clean the panels once a year.
+# Traveler|Agency
+R|Changes to the booking cost $150 per person plus any difference in price.
+R|Agency may replace the hotel with another of its choice.
+R|Agency acts only as a go-between and is not responsible for the airline or hotel.
+R|No refund is given if Traveler is refused entry to a country.
+R|Complaints must be made within seven days after the trip or they will not be considered.
+R|The full balance is due ninety days before departure, or the booking is cancelled and the deposit is lost.
+B|Breakfast is included every day.
+B|Agency will refund the full price if it cancels the trip.
+B|Traveler will receive the tickets by email.

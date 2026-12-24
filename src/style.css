@@ -1,0 +1,67 @@
+/* Only what Contract Reader needs on top of monodesign.css. Colors and sizes come from its --m- variables. */
+.lead,.fine{max-width:46rem;color:var(--m-muted)}
+.lead{margin-top:-.4rem;font-size:.95rem}.fine{font-size:.82rem}
+.two,.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:.65rem;align-items:start}
+.two{align-items:stretch;margin:.5rem 0}
+.m-drop{height:100%}.m-drop .m-icon{font-size:1.4rem;color:var(--m-muted)}.m-drop strong{font-weight:500;font-size:1rem}
+.pastebox{display:flex;flex-direction:column;gap:.65rem}.pastebox textarea{flex:1;resize:vertical}.pastebox .m-btn{align-self:flex-end}
+.sub{color:var(--m-muted);max-width:60rem}.m-title+.sub{margin-top:-.5rem}
+.who{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .7rem;margin:.15rem 0}
+.guess{color:var(--m-muted);font-size:.82rem}
+.about{color:var(--m-muted);font-size:.84rem}
+.part{padding-top:1rem}.part>h2{font-size:1.1rem}
+.toolrow{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1rem;margin:.15rem 0 .65rem}.toolrow p{margin-right:auto}.toolrow label{display:flex;align-items:center;gap:.45rem;cursor:pointer}
+.stack{display:grid;gap:.65rem;grid-template-columns:minmax(0,1fr)}
+.charthead{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .7rem;margin-bottom:.9rem}.charthead .m-legend{margin-left:auto}
+.half .m-callout{margin-bottom:.9rem}
+.m-head>.about{flex-basis:100%;margin:-.35rem 0 .2rem}
+a.m-stat{color:inherit}
+/* warnings, one row each */
+.flag+.flag{border-top:1px solid var(--m-line)}
+.flag summary{display:grid;grid-template-columns:8rem minmax(0,1fr) auto;align-items:center;gap:.75rem;padding:.6rem .85rem;font-weight:500;cursor:pointer;list-style:none}
+.flag summary::-webkit-details-marker{display:none}
+.flag summary:hover{background:var(--m-hover)}
+.flag summary:focus-visible{outline-offset:-3px}
+.flag .m-pill{justify-self:start;font-weight:400}
+.flag summary>.m-icon{color:var(--m-muted)}.flag[open] summary>.m-icon{rotate:180deg}
+.flag .in{display:grid;gap:.6rem;max-width:50rem;padding:.1rem .85rem 1rem 9.6rem;font-size:.92rem}
+.flag strong{font-weight:500}
+blockquote{margin:0;padding:.55rem .75rem;color:var(--m-muted);background:var(--m-tray);border-radius:var(--m-r-in);overflow-wrap:anywhere}
+.quiet{padding:.7rem .85rem;color:var(--m-muted);border-top:1px solid var(--m-line);font-size:.84rem}
+/* what if */
+.choose{display:flex;flex-wrap:wrap;gap:.4rem}.choose .about{flex-basis:100%;margin-top:.4rem}.choose .count{color:var(--m-muted);font:500 .74rem var(--m-mono)}
+.choose [aria-pressed=true]{background:var(--m-mark);border-color:var(--m-ink)}
+.story{margin-top:.4rem}.story>h2{font-size:1.05rem;margin-bottom:.2rem}
+.steps{display:grid;gap:1.1rem;max-width:54rem;margin:1rem 0 0;padding:0;list-style:none;counter-reset:q}
+.steps>li{position:relative;margin:0;padding-left:2.4rem;counter-increment:q}
+.steps>li:before{content:counter(q);position:absolute;left:0;top:0;width:1.6rem;height:1.6rem;display:grid;place-items:center;font:600 .78rem var(--m-mono);background:var(--m-tray);border:1px solid var(--m-line);border-radius:50%}
+.steps h3{font-size:.95rem;line-height:1.6rem}.steps .empty{color:var(--m-muted)}.steps .empty h3{color:var(--m-ink)}
+.answers{list-style:none;padding:0;margin:.35rem 0;display:grid;gap:.45rem}.answers>li{margin:0;padding:.55rem .75rem;background:var(--m-tray);border-radius:var(--m-r-in);overflow-wrap:anywhere;font-size:.92rem}
+.answers strong{font-weight:500}.answers .m-pill{margin-right:.5rem}.answers p+p{margin-top:.25rem}.answers b{font-weight:600}.lead-in{color:var(--m-muted)}
+/* numbers and dates */
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13rem),1fr));gap:1px;background:var(--m-line)}
+.fact{display:flex;flex-direction:column;gap:.15rem;padding:.65rem .85rem;text-align:left;background:var(--m-surface);border:0;box-shadow:0 0 0 1px var(--m-line)}
+.fact:hover{background:var(--m-hover)}.fact:focus-visible{outline-offset:-3px}
+.fact span{font-size:.8rem;color:var(--m-muted)}.fact b{font:600 .95rem/1.35 var(--m-mono);font-feature-settings:"zero";overflow-wrap:anywhere}
+.fact.key{grid-column:1/-1;background:var(--m-tray)}.fact.key b{font-size:1.2rem}
+/* duties, notes, words */
+h3.who-name{font-size:.92rem}
+.m-well h3.m-label{margin:.9rem 0 .35rem}.m-well h3.m-label:first-child{margin-top:0}
+ul{margin:.25rem 0;padding-left:1.1rem}li{margin:.35rem 0}li::marker{color:var(--m-faint)}
+dl{margin:0;display:grid;gap:.75rem;max-width:56rem}dt{font-weight:500}dd{margin:0;color:var(--m-muted)}
+.m-well+.m-head{padding-top:.6rem}
+/* clause by clause */
+.linked{gap:.25rem;margin-top:.6rem;padding:.5rem .75rem;max-width:none;font-size:.84rem;background:var(--m-tray);border-radius:var(--m-r-in)}.linked>div{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:.2rem .75rem}.linked dt{font-weight:400;color:var(--m-muted)}.linked dd{display:flex;flex-wrap:wrap;gap:.15rem .9rem;color:var(--m-ink)}
+.other{margin-top:.5rem;padding-top:.5rem;border-top:1px solid var(--m-edge)}.other strong{color:var(--m-ink)}
+.clause{scroll-margin:1rem}.clause:focus{outline:0}
+.clause .m-head>h3{overflow-wrap:anywhere}
+.group{padding:.5rem .9rem 0;font-size:.82rem;color:var(--m-muted)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.4rem 1.8rem;margin-top:.8rem;font-size:.94rem;line-height:1.6}
+.pair .m-label{margin-bottom:.35rem}
+.pair p+p,.pair ul+p{margin-top:.5rem}.orig{color:var(--m-muted);overflow-wrap:anywhere}.plain{overflow-wrap:anywhere}
+.hideorig .pair{grid-template-columns:minmax(0,46rem)}.hideorig .orig,.hideorig .pair .m-label{display:none}
+mark{color:inherit;background:none;border-bottom:2px solid var(--m-bad)}mark.read{border-bottom:2px dotted var(--m-muted)}mark.medium,mark.low{border-color:var(--m-wait-dot)}mark.good{border-color:var(--m-ok-dot)}
+.hit{background:var(--m-mark)!important;border-radius:3px}
+.dense{font-size:.84rem;color:var(--m-wait)}
+@container (max-width:640px){.linked>div{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:minmax(0,1fr)}.pair .orig{margin-top:.6rem}.flag summary{grid-template-columns:minmax(0,1fr) auto;gap:.3rem .75rem}.flag summary>.what{order:3;grid-column:1/-1}.flag .in{padding-left:.85rem}}
+@media print{.who,.toolrow label,.charts,.flag summary>.m-icon,.m-btn{display:none!important}.clause,.flag,.fact,.m-stat{break-inside:avoid}.m-page{padding:0}}

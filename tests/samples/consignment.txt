@@ -1,0 +1,28 @@
+COMMERCIAL EQUIPMENT CONSIGNMENT AGREEMENT
+This Commercial Equipment Consignment Agreement (this "Agreement") is entered into as of [Effective Date] by and between MedTech Precision Supply Corp. ("Consignor") and [Agency Legal Name] ("Consignee").
+1. DEFINITIONS
+1.1 "Aging Threshold" means the maximum inventory holding duration specified in Appendix A, Item 4.
+1.2 "Consigned Goods" means the diagnostic instruments and hardware units delivered to Consignee pursuant to this Agreement.
+1.3 "Deemed Purchase Event" means any occurrence triggering mandatory title conversion under Section 4.3.
+2. CONSIGNMENT APPOINTMENT
+2.1 Delivery on Consignment. Consignor shall deliver Consigned Goods to Consignee’s facility for resale to end-user clinics within the assigned region.
+2.2 Title Retention. Title to Consigned Goods remains with Consignor until sold to an end-user or until the occurrence of a Deemed Purchase Event.
+3. CUSTODY, INSURANCE, AND REPORTING
+3.1 Risk of Loss. Notwithstanding Consignor’s retention of title, Consignee assumes all risk of physical loss, theft, obsolescence, or damage from the moment Consigned Goods leave Consignor’s warehouse.
+3.2 Insurance. Consignee shall maintain all-risk property insurance naming Consignor as sole loss payee for full replacement value.
+4. SETTLEMENT, REMITTANCE, AND CONVERSION
+4.1 Proceeds Trust. Upon sale to an end-user, Consignee shall hold gross sale proceeds in a segregated fiduciary trust account and remit Consignor’s wholesale transfer price within five (5) business days.
+4.2 No Return Privilege. Consignee may not return unsold Consigned Goods to Consignor for credit or restocking without Consignor’s prior written authorization, which may be withheld for any reason.
+4.3 Mandatory Title Conversion. Any unit of Consigned Goods remaining unsold in Consignee’s custody beyond the Aging Threshold (Section 1.1) shall automatically trigger a Deemed Purchase Event. Upon such event, title shall immediately transfer to Consignee, and Consignee shall be unconditionally obligated to pay Consignor the full wholesale transfer price within ten (10) days as an irrevocable debt obligation, regardless of whether Consignee ever resells the unit.
+5. DEFAULT AND REMEDIES
+5.1 Cross-Default. Failure to remit payment following a Deemed Purchase Event entitles Consignor to repossess all remaining Consigned Goods without judicial process while retaining the right to collect the full accelerated balance of all converted units.
+5.2 Legal Fees. Consignee shall reimburse Consignor for all attorney’s fees and collection costs incurred in enforcing this Agreement.
+6. TERM AND GOVERNING LAW
+6.1 Term. This Agreement continues for two (2) years unless terminated by Consignor upon ten (10) days' notice.
+6.2 Governing Law. Governed by the laws of the State of Florida.
+APPENDIX A: LOGISTICS AND INVENTORY PARAMETERS
+
+* Item 1 (Wholesale Transfer Price): $4,800.00 per unit.
+* Item 2 (Minimum Order Batch): 10 units per shipment.
+* Item 3 (Storage Standard): ISO Class 7 Cleanroom or climate-controlled medical storage.
+* Item 4 (Aging Threshold): Forty-five (45) calendar days from the date of initial carrier dispatch from Consignor’s facility.

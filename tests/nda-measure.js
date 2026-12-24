@@ -1,0 +1,15 @@
+// Does the program notice each kind of term in a confidentiality agreement? (ContractNLI) Counted once per agreement.
+// Usage: jsc src/language.js src/rules.js src/engine.js tests/nda-measure.js -- dev|check|test [misses]
+const part = arguments[0] || 'dev', show = arguments[1] === 'misses'; if (show && part !== 'dev') throw new Error('Only the dev part may be read.');
+// 'said' = the agreement says something about it, either way. 'yes' = it says exactly this.
+const WANT = { 'nda-11': ['ndareverse', 'yes', 'No taking apart'], 'nda-16': ['ndareturn', 'yes', 'Return or destroy'], 'nda-15': ['ndanorights', 'yes', 'No rights to it'], 'nda-10': ['ndasecret', 'yes', 'The deal itself is secret'], 'nda-1': ['ndamark', 'yes', 'Must be marked'], 'nda-19': ['survive', 'yes', 'Continues afterwards'], 'nda-12': ['ndaown', 'yes', 'Your own work is excepted'], 'nda-20': ['ndakeep', 'yes', 'May keep some copies'], 'nda-3': ['ndaoral', 'yes', 'Spoken information counts'], 'nda-18': ['nonsolicit', 'yes', 'No hiring their people'], 'nda-7': ['ndashare', 'yes', 'May share with advisers'], 'nda-17': ['ndacopy', 'said', 'Making copies'], 'nda-8': ['ndacompelled', 'yes', 'Warn them if the law forces you'], 'nda-13': ['ndaother', 'yes', 'Learned from others is excepted'], 'nda-5': ['ndastaff', 'yes', 'May share with staff'], 'nda-4': ['ndapurpose', 'yes', 'Only for the agreed purpose'] };
+const T = {}, miss = {}, wrong = {}; let n = 0, w = [], ty = {};
+for (const d of JSON.parse(read(`tests/nda/data/${part}.simple.json`))) {
+  const a = ContractEngine.analyze(d.text), by = {}; n++; for (const f of a.flags) (by[f.rule] = by[f.rule] || []).push(...f.places.map(p => p.quote)); w.push(a.flags.filter(f => /high|medium/.test(f.level)).length); const t = a.type ? a.type.id : 'none'; ty[t] = (ty[t] || 0) + 1;
+  for (const [k, [r, how]] of Object.entries(WANT)) { const l = d.labels[k], y = !!l && (how === 'said' || l.yes), g = !!by[r], o = T[k] = T[k] || { y: 0, hit: 0, no: 0, bad: 0 }; if (y) { o.y++; if (g) o.hit++; else (miss[k] = miss[k] || []).push(l.at.map(([x, z]) => d.text.slice(x, z)).join(' // ').replace(/\s+/g, ' ').slice(0, 330)); } else { o.no++; if (g) { o.bad++; (wrong[k] = wrong[k] || []).push(by[r][0].slice(0, 230)); } } }
+}
+const p = (a, b) => b ? Math.round(100 * a / b) + '%' : '-', s = { y: 0, hit: 0, no: 0, bad: 0 };
+print(`${part}: ${n} agreements; types ${JSON.stringify(ty)}; warnings median ${w.sort((a, b) => a - b)[n >> 1]}`);
+for (const [k, o] of Object.entries(T)) { print(`${WANT[k][2]} | in ${o.y}, noticed ${p(o.hit, o.y)} | not in ${o.no}, noted anyway ${p(o.bad, o.no)}`); for (const q in s) s[q] += o[q]; }
+print(`ALL | in ${s.y}, noticed ${p(s.hit, s.y)} | not in ${s.no}, noted anyway ${p(s.bad, s.no)}`);
+if (show) for (const k in WANT) { print('## ' + WANT[k][2]); const pick = (l, c) => (l || []).filter((_, i) => i % Math.max(1, Math.ceil(l.length / c)) === 0); pick(miss[k], 6).forEach(m => print('  - ' + m)); pick(wrong[k], 3).forEach(m => print('  x ' + m)); }

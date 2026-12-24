@@ -1,0 +1,34 @@
+R|Borrower's household goods stand as pledge for the advance.
+R|If Borrower relocates abroad, Lender can call in the debt.
+R|Lender may adjust the margin on this loan as it sees fit.
+R|Borrower waives the benefit of any homestead exemption.
+R|An origination charge of $600 is taken out of the loan before Borrower receives it.
+R|Payments are applied first to costs, then to interest, and only then to principal.
+R|Borrower may repay early only on payment of six months of interest.
+R|Lender may contact Borrower's employer about overdue sums.
+R|The rate shall never fall below fourteen percent but may rise without limit.
+R|Borrower accepts service of legal papers by email and gives up objections to it.
+R|Interest keeps running during any dispute.
+R|Borrower must take out credit insurance chosen by Lender.
+R|Failure to reply to a statement in fifteen days makes it binding on Borrower.
+R|Lender may sell this debt to anyone, and Borrower will then owe that buyer.
+R|A co-signer answers for the full debt from day one.
+R|Lender may debit any account in Borrower's name.
+R|Borrower agrees not to post negative reviews about Lender.
+R|Upon default, Lender may enter Borrower's home to collect the goods.
+R|The final instalment is $9,400.
+R|Any overpayment under $50 will not be returned.
+B|Lender shall send Borrower a yearly statement.
+B|Borrower shall make payments by bank transfer.
+B|The loan is for the purchase of a used car.
+B|Borrower may ask for a copy of this contract.
+B|Lender shall confirm receipt of each payment.
+B|Lender shall give Borrower thirty days to correct a missed payment.
+B|Borrower may repay the loan early at no cost.
+B|The first payment is due on May 1, 2027.
+B|Lender will not share Borrower's information with advertisers.
+B|Both parties shall keep their contact details current.
+B|Borrower shall own the car once the loan is repaid.
+B|Lender's office is open on weekdays.
+B|This contract replaces the draft dated April 2, 2027.
+B|Words in the singular include the plural.

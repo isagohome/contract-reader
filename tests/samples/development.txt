@@ -1,0 +1,35 @@
+MASTER SERVICES AND DEVELOPMENT AGREEMENT
+This Master Services and Development Agreement (this "Agreement") is made as of [Effective Date] between Apex Retail Group, LLC ("Client") and [Developer Legal Name] ("Contractor").
+1. DEFINITIONS
+1.1 "Acceptance Protocol" means the multi-stage validation procedure detailed in Schedule 2.
+1.2 "Background Technology" means pre-existing code libraries, frameworks, and tools owned by Contractor prior to the Effective Date and explicitly itemized on Schedule 3.
+1.3 "Deliverables" means all software code, documentation, interfaces, and architectures created, modified, or utilized during the performance of Services.
+2. SCOPE OF SERVICES
+2.1 Engagement. Contractor shall design, develop, and deploy custom software modules as specified in Statement of Work No. 1 (Schedule 1).
+2.2 Change Requests. Client may modify functional specifications at any time prior to final deployment. Contractor shall implement minor scope refinements at no additional charge.
+3. COMPENSATION AND INVOICING
+3.1 Milestone Billing. Fees shall be invoiced upon completion of milestones outlined in Schedule 1.
+3.2 Conditional Payment Precedent. Client’s obligation to remit payment on any invoice is strictly conditioned upon formal written sign-off under the Acceptance Protocol (Section 1.1). Commercial deployment or internal production use of Deliverables by Client shall not constitute acceptance.
+4. INTELLECTUAL PROPERTY RIGHTS
+4.1 Work Made for Hire. All Deliverables shall be deemed "works made for hire" for Client. To the extent any Deliverable does not qualify, Contractor hereby irrevocably assigns all right, title, and interest worldwide to Client.
+4.2 Unscheduled Tooling Transfer. Any Contractor utilities, scripts, or modular libraries integrated into or used to compile the Deliverables that are not itemized with specificity on Schedule 3 prior to execution of this Agreement are hereby irrevocably assigned to Client as part of the Deliverables without additional royalty or compensation.
+5. REPRESENTATIONS AND WARRANTIES
+5.1 Non-Infringement. Contractor warrants that Deliverables will be original and free of third-party encumbrances or open-source copyleft licenses.
+5.2 Remediation. For twenty-four (24) months post-delivery, Contractor shall correct any non-conformity reported by Client at Contractor’s sole expense.
+6. TERMINATION
+6.1 Termination for Convenience by Client. Client may terminate this Agreement at any time upon twenty-four (24) hours' written notice. Upon such termination, Client shall have no obligation to pay for partially completed milestones, and Contractor shall immediately deliver all work-in-progress to Client.
+6.2 No Termination for Convenience by Contractor. Contractor may not terminate this Agreement prior to completion of all active Statements of Work.
+7. GENERAL
+7.1 Dispute Resolution. Any dispute shall be resolved by binding arbitration administered in New York, New York.
+SCHEDULE 1: MILESTONES
+
+* Milestone 1: Architecture & Prototype ($15,000)
+* Milestone 2: Core Engine & Integration ($25,000)
+
+SCHEDULE 2: ACCEPTANCE PROTOCOL
+
+* Final acceptance requires written certification signed jointly by Client’s Chief Technology Officer and Chief Financial Officer following ninety (90) days of zero-defect production operation. Client may withhold certification in its sole subjective discretion.
+
+SCHEDULE 3: CONTRACTOR BACKGROUND TECHNOLOGY
+
+* [Intentionally Left Blank Unless Completed Prior to Signing]

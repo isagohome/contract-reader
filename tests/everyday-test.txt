@@ -1,0 +1,58 @@
+# Guest|Host
+R|Guest forfeits the whole payment when cancelling less than two weeks before arrival.
+R|Host may charge Guest's card for damage found up to fourteen days after departure.
+R|More than six people in the house will end the stay without a refund.
+R|Guest is answerable for anything broken during the stay, whoever broke it.
+R|Cameras are installed at the entrance and in the garden.
+R|Host does not promise that the pool will be open.
+R|Leaving after eleven o'clock costs $50 for each half hour.
+B|Host will leave clean towels for Guest.
+B|Guest can park one car in the driveway.
+B|Host will send the door code on the day of arrival.
+# Couple|Venue
+R|The date is not reserved until Venue has received a payment that cannot be returned.
+R|Couple must use a caterer from Venue's list.
+R|The final number of guests cannot be lowered after the first of May.
+R|Venue may move the event to another room.
+R|A service charge of 22% is added to all food and drinks.
+R|If the event runs late, Couple pays $400 for every extra hour.
+R|Venue is not to blame if bad weather stops the event.
+R|Couple shall take out insurance for the event at their own cost.
+B|Venue provides tables and chairs for one hundred guests.
+B|Couple may visit the room twice before the event.
+B|The hall opens at noon.
+# Owner|Kennel
+R|Kennel may take the dog to any vet it chooses and send the bill to Owner.
+R|A dog that is not picked up within ten days will be given to a shelter.
+R|Owner accepts that dogs can be hurt while playing together.
+R|Owner pays for injuries the dog causes to people or other animals.
+R|Prices are higher on public holidays.
+B|Kennel will feed the dog twice a day.
+B|Owner should bring the dog's own blanket.
+B|Kennel will call Owner if the dog is ill.
+# Musician|Label
+R|Label owns the recordings forever.
+R|Musician receives nothing until Label has earned back all its costs.
+R|Label decides whether and when the songs are released.
+R|Musician must deliver three more albums if Label asks for them.
+R|Musician may not record the same songs for anyone else for seven years.
+R|Label may use Musician's name and picture on any product.
+B|Label will pay Musician twice a year.
+B|Musician may listen to the final version before release.
+# Customer|Mover
+R|Mover's estimate is not binding and the final bill may be higher.
+R|Mover will not unload until the full bill has been paid.
+R|Mover pays no more than sixty cents per pound for lost or broken items.
+R|Claims for damage must be sent within nine months or they are lost.
+R|Customer pays for storage if nobody is home to receive the goods.
+R|Mover may use other companies to do the work.
+B|Mover will bring blankets and boxes.
+B|Customer will be told the arrival time the evening before.
+B|Mover carries the furniture to the second floor.
+# Volunteer|Charity
+R|Volunteer takes part at Volunteer's own peril.
+R|Charity can send Volunteer home at any moment.
+R|Volunteer gives Charity all rights in photographs taken at the event.
+R|Volunteer will cover Charity's losses if someone sues because of Volunteer.
+B|Charity provides lunch and water.
+B|Volunteer will wear the yellow vest.

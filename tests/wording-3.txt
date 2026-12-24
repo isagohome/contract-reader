@@ -1,0 +1,30 @@
+R|Employer can relocate Employee to any of its sites on short notice.
+R|Commission earned but not yet paid at departure stays with Employer.
+R|Employee is on call every weekend without extra pay.
+R|Employee agrees never to discuss wages with coworkers.
+R|Employer may reduce hours when business is slow.
+R|Leaving within two years means refunding the $5,000 course.
+R|Employee hands over the rights in anything invented at home.
+R|Employee must pay for damaged tools.
+R|Holiday not taken by December 31 is gone.
+R|Employer may search bags and lockers.
+R|The trial period may be prolonged as often as Employer likes.
+R|Employee may not take a job in the same industry within 100 miles.
+R|Employer may change shift times on the day itself.
+R|Employee's final wages are held until all property is returned.
+R|Pay is reviewed downward if targets are missed.
+R|Employee gives up any claim to unpaid breaks.
+R|Employer may use Employee's name and photo in advertising after they leave.
+R|Employee covers the cost of uniforms and background checks.
+B|Employer shall pay Employee every second Friday.
+B|Employee shall report to the store manager.
+B|Employer shall provide safety equipment free of charge.
+B|The workplace is at 12 Main Street.
+B|Employee receives twenty days of vacation each year.
+B|Employer shall keep Employee's medical information private.
+B|Employee shall follow the safety instructions.
+B|Work begins at nine in the morning.
+B|Employee may ask to see the personnel file.
+B|Employer shall give Employee a copy of this contract.
+B|Employer shall contribute to the pension plan.
+B|This position is full-time.

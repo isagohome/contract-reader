@@ -1,0 +1,28 @@
+// Contract clauses sorted into 100 topics (LEDGAR). Does the program describe the clause as the right kind?
+// The titles were removed from this collection, so each clause is scored by its text alone, and again with its topic name put back as a title.
+// Usage: jsc src/language.js src/rules.js src/engine.js tests/ledgar-measure.js -- dev|check|test [step] [misses]
+const split = arguments[0] || 'dev', step = +(arguments[1] || 1), show = arguments[2] === 'misses' && split === 'dev';
+// Which descriptions are a right answer. Labels that name no topic ("General", "Miscellaneous", "Agreements") are left out.
+const OK = {
+  'Adjustments': 'sharechange', 'Amendments': 'changes', 'Anti-Corruption Laws': 'compliance', 'Applicable Laws': 'law compliance', 'Approvals': 'permission authority', 'Arbitration': 'arbitration', 'Assignments': 'assignment bindingeffect', 'Assigns': 'assignment bindingeffect',
+  'Authority': 'authority organization', 'Authorizations': 'authority permission organization', 'Base Salary': 'pay', 'Benefits': 'pay', 'Binding Effects': 'bindingeffect assignment', 'Books': 'records audit reporting accounts', 'Brokers': 'brokers', 'Capitalization': 'shares', 'Change In Control': 'companysold',
+  'Closings': 'closing', 'Compliance With Laws': 'compliance', 'Confidentiality': 'confidentiality', 'Consent To Jurisdiction': 'law', 'Consents': 'permission', 'Construction': 'construction definitions headings', 'Cooperation': 'furtherhelp', 'Costs': 'costs payment', 'Counterparts': 'counterparts', 'Death': 'deathillness',
+  'Defined Terms': 'definitions construction', 'Definitions': 'definitions', 'Disability': 'deathillness', 'Disclosures': 'confidentiality publicity fullfacts', 'Duties': 'duties', 'Effective Dates': 'starts term', 'Effectiveness': 'starts term', 'Employment': 'duties', 'Enforceability': 'authority severability', 'Enforcements': 'courtorder law default costs',
+  'Entire Agreements': 'entire', 'Erisa': 'pension', 'Existence': 'organization', 'Expenses': 'costs payment', 'Fees': 'payment costs', 'Financial Statements': 'accounts', 'Forfeitures': 'vesting', 'Further Assurances': 'furtherhelp', 'Governing Laws': 'law', 'Headings': 'headings', 'Indemnifications': 'indemnity', 'Indemnity': 'indemnity',
+  'Insurances': 'insurance', 'Integration': 'entire', 'Intellectual Property': 'ip', 'Interests': 'interest', 'Interpretations': 'construction definitions headings', 'Jurisdictions': 'law', 'Liens': 'liens security', 'Litigations': 'lawsuits', 'Modifications': 'changes', 'No Conflicts': 'noconflict', 'No Defaults': 'nodefault default', 'No Waivers': 'nowaiver',
+  'Non-Disparagement': 'disparaging', 'Notices': 'notices', 'Organizations': 'organization', 'Participations': 'loanshare assignment', 'Payments': 'payment interest', 'Positions': 'duties', 'Publicity': 'publicity', 'Records': 'records audit reporting accounts', 'Releases': 'release', 'Remedies': 'default remedy courtorder', 'Representations': 'warranty',
+  'Sales': 'saleterms', 'Sanctions': 'compliance', 'Severability': 'severability', 'Solvency': 'solvency', 'Specific Performance': 'courtorder', 'Submission To Jurisdiction': 'law', 'Subsidiaries': 'subsidiaries', 'Successors': 'bindingeffect assignment', 'Survival': 'survival', 'Tax Withholdings': 'withholding taxes', 'Taxes': 'taxes withholding',
+  'Terminations': 'termination', 'Terms': 'term termination', 'Titles': 'liens title headings', 'Transactions With Affiliates': 'relateddeals', 'Use Of Proceeds': 'loanuse', 'Vacations': 'pay', 'Venues': 'law', 'Vesting': 'vesting', 'Waiver Of Jury Trials': 'arbitration', 'Waivers': 'nowaiver changes', 'Warranties': 'warranty', 'Withholdings': 'withholding taxes',
+};
+const T = {}, W = {}; let left = 0;
+JSON.parse(read(`tests/ledgar/data/${split}.json`)).forEach((d, i) => {
+  if (i % step) return; const want = OK[d.label]; if (!want) { left++; return; }
+  const text = ContractEngine.clean(d.text), id = h => { const t = ContractEngine.classify({ heading: h, paras: [text] }, false); return t ? t[0] : ''; }, a = id(''), b = id(d.label), ok = x => want.split(' ').includes(x);
+  for (const k of [d.label, 'ALL']) { const o = T[k] || (T[k] = { n: 0, r: 0, none: 0, h: 0, hn: 0, as: {}, hs: {}, miss: [] }); o.n++; if (ok(a)) o.r++; else { if (!a) o.none++; o.as[a || '-'] = (o.as[a || '-'] || 0) + 1; o.miss.push([a, text.replace(/\s+/g, ' ')]); } if (ok(b)) o.h++; else { if (!b) o.hn++; o.hs[b || '-'] = (o.hs[b || '-'] || 0) + 1; } }
+  if (a) { const w = W[a] || (W[a] = { n: 0, r: 0 }); w.n++; if (ok(a)) w.r++; }
+});
+const pc = (x, n) => Math.round(100 * x / n) + '%', most = o => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 4).map(x => x.join(' ')).join(', ');
+print(`${split}; ${left} clauses with a vague label left out. Columns: how many | text alone: right, nothing, wrong | with the title: right, nothing, wrong`);
+for (const [k, o] of Object.entries(T).sort((a, b) => b[1].n - a[1].n)) print(`${k} | ${o.n} | ${pc(o.r, o.n)} ${pc(o.none, o.n)} ${pc(o.n - o.r - o.none, o.n)} | ${pc(o.h, o.n)} ${pc(o.hn, o.n)} ${pc(o.n - o.h - o.hn, o.n)}` + (split === 'dev' && k !== 'ALL' ? ` | instead: ${most(o.as)} // ${most(o.hs)}` : ''));
+if (split === 'dev') print('how often each description is right: ' + Object.entries(W).sort((a, b) => a[1].r / a[1].n - b[1].r / b[1].n).map(([k, w]) => `${k} ${pc(w.r, w.n)}/${w.n}`).join(', '));
+if (show) for (const [k, o] of Object.entries(T)) if (k !== 'ALL') { print('\n## ' + k + ' ' + o.miss.length); const s = Math.max(1, Math.ceil(o.miss.length / 7)); for (let i = 0; i < o.miss.length; i += s) print(` - [${o.miss[i][0]}] ${o.miss[i][1].slice(0, 260)}`); }

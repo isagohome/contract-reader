@@ -1,0 +1,24 @@
+R|Shop buys whatever is left on the shelf after three months.
+R|Brand will not take back leftover stock.
+R|Items Shop cannot sell by June become Shop's to pay for.
+R|Shop pays for anything stolen, even though Brand still owns it.
+R|Brand may collect its goods from the store without asking a judge.
+R|Shop must bank the takings separately and send them on within two days.
+R|Only Brand can call off this deal before it ends.
+R|Any insurance payout goes to Brand alone.
+R|Brand decides how many boxes to ship each month.
+R|The selling period starts when the truck leaves Brand's depot.
+R|Shop owes the full price for units that go out of date.
+R|Brand may lower Shop's share of each sale.
+R|One missed payment makes every invoice due that day.
+R|Shop covers Brand's lawyer if there is a dispute.
+B|Brand shall deliver the goods to the store.
+B|Shop may send back unsold goods at any time.
+B|Brand shall replace broken units.
+B|Shop shall display the goods near the entrance.
+B|Shop keeps thirty dollars from each sale.
+B|Brand shall send a price list every spring.
+B|Shop shall count the stock once a month.
+B|Brand shall insure the goods during transport.
+B|Either side may end this agreement with sixty days of notice.
+B|The goods are cameras and lenses.

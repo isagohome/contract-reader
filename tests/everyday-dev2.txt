@@ -1,0 +1,76 @@
+# Resident|Owner
+R|Resident must pay for damage caused by guests, whether or not Resident was present.
+R|Owner may keep the entire deposit if Resident leaves before the lease ends.
+R|Resident shall give at least sixty days' written notice before moving out, or the lease continues month to month at 125% of the rent.
+R|Resident shall be charged $75 for each day rent remains unpaid.
+R|Owner's insurance does not cover Resident's belongings.
+R|Owner may relocate Resident to a comparable unit at any time.
+R|Resident waives the right to withhold rent for repairs that have not been made.
+R|Resident shall unclog drains and replace smoke detector batteries at Resident's own cost.
+R|Owner may add or change community rules at any time and Resident must follow them.
+R|A pet fee of $400 and additional monthly pet rent of $50 apply and will not be returned.
+R|If Owner has to go to court, Resident shall pay Owner's attorney fees.
+R|Resident may not sublet or list the unit on short-term rental websites.
+B|Owner will repair the roof and the outside walls.
+B|The lease runs from June 1 to May 31.
+B|Laundry machines are located in the basement.
+B|Owner will paint the unit before Resident moves in.
+B|Resident will receive two sets of keys.
+# Worker|Company
+R|Worker is not guaranteed a minimum number of hours in any week.
+R|Commission is paid only after the customer has paid in full, and is lost if Worker leaves first.
+R|Company may recover any overpaid commission from Worker's future pay.
+R|Worker must buy and maintain the required uniform and tools at Worker's own expense.
+R|Worker is an independent contractor and is responsible for all taxes and insurance.
+R|Company may end this agreement at any time, with or without a reason.
+R|Worker shall give three months' notice before leaving, while Company may end employment immediately.
+R|Worker shall not discuss pay with other workers.
+R|Worker agrees that all disputes will be decided by private arbitration and not by a court.
+R|Worker shall not recruit any employee of Company for two years after leaving.
+R|Worker shall be available on call during nights without extra pay.
+B|Worker will be paid $24 per hour.
+B|Company will provide safety training during the first week.
+B|Worker receives ten paid sick days each year.
+B|Company will reimburse travel costs within fourteen days.
+B|Lunch breaks last forty-five minutes.
+# Subscriber|Carrier
+R|Subscriber must return the equipment within ten days after cancellation or pay $300.
+R|Speeds may be reduced after 40 GB of use in a month.
+R|A one-time activation fee of $45 is added to the first bill.
+R|Carrier may raise the monthly price at any time by posting a notice online.
+R|The remaining price of the phone becomes due at once if service is cancelled.
+R|Subscriber agrees to receive marketing calls and text messages from Carrier and its partners.
+R|Service is provided as is and Carrier does not promise it will work without interruption.
+R|Credits for outages are given only if Subscriber asks within thirty days.
+R|Unused data does not carry over to the next month.
+B|The plan includes unlimited calls and texts.
+B|Bills are sent on the fifteenth of each month.
+B|Subscriber can change the plan online at any time.
+B|Customer support is open every day.
+# Parent|Daycare
+R|A late pickup fee of $2 per minute applies after six o'clock.
+R|Full tuition is due even when the child is absent or the center is closed.
+R|The registration fee is nonrefundable.
+R|Daycare may dismiss a child immediately if it decides this is best for the group.
+R|Parent agrees not to hold Daycare responsible for injuries during outings.
+R|Tuition may be raised with two weeks' notice.
+R|Parent shall give thirty days' written notice of withdrawal or pay one month's tuition.
+B|Snacks and lunch are included.
+B|The center opens at seven o'clock.
+B|Daycare will call Parent if the child becomes ill.
+B|Two teachers are present in each room.
+# Buyer|Seller
+R|All sales are final and no refunds will be given.
+R|Buyer accepts the car as it stands with all faults.
+R|Buyer loses the down payment if the purchase does not go through.
+R|Delivery dates are approximate and Seller is not liable for late delivery.
+R|Seller may cancel the order if the price was listed by mistake.
+R|Buyer must pay the cost of shipping any returned item.
+R|A restocking charge of twenty percent applies to returned goods.
+R|The guarantee ends if anyone other than Seller repairs the item.
+R|Ownership passes to Buyer only after the last payment has been made.
+B|Seller will deliver the sofa to the ground floor.
+B|The price includes sales tax.
+B|Buyer may inspect the car before paying.
+B|Seller guarantees the battery for three years.
+B|Seller will refund the price if the item is not in stock.

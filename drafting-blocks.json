@@ -1,0 +1,146 @@
+{
+ "note": "Starter clauses from the owner's clause pack, December 2026. Not used by Contract Reader. No lawyer has checked them.",
+ "blocks": [
+  {
+   "id": "payment",
+   "title": "Payment",
+   "text": "Customer will pay each correct invoice within {{days}} days after receiving it. Late amounts earn interest at {{rate}}% per month or the legal maximum, whichever is lower. If Customer disputes part of an invoice in good faith, it will explain why in writing before the due date and pay the rest on time.",
+   "fields": [
+    "days",
+    "rate"
+   ]
+  },
+  {
+   "id": "term_renewal",
+   "title": "Term and renewal",
+   "text": "This Agreement starts on {{start_date}} and ends on {{end_date}}. It renews only if both parties agree in writing.",
+   "fields": [
+    "start_date",
+    "end_date"
+   ]
+  },
+  {
+   "id": "auto_renewal",
+   "title": "Automatic renewal (balanced)",
+   "text": "This Agreement renews for {{renewal_length}} at a time unless either party gives notice at least {{notice_days}} days before the current term ends. {{provider}} will send a reminder between {{remind_max}} and {{remind_min}} days before that deadline. If it doesn't, the other party may end the renewed term on 30 days' notice.",
+   "fields": [
+    "renewal_length",
+    "notice_days",
+    "provider",
+    "remind_max",
+    "remind_min"
+   ]
+  },
+  {
+   "id": "termination",
+   "title": "Ending the contract",
+   "text": "Either party may end this Agreement (a) on {{notice_days}} days' written notice for any reason, or (b) at once by written notice if the other party materially breaches it and does not fix the breach within {{cure_days}} days after being told in writing. Customer will pay for goods delivered and work done before the end date.",
+   "fields": [
+    "notice_days",
+    "cure_days"
+   ]
+  },
+  {
+   "id": "cap",
+   "title": "Limit on liability (mutual)",
+   "text": "Each party's total liability under this Agreement is limited to the greater of {{cap_amount}} and the amounts paid and payable under it in the 12 months before the claim arose. Neither party is liable for indirect or consequential loss. These limits do not apply to (a) fraud or willful misconduct, (b) a party's duty to indemnify under Section {{indemnity_section}}, (c) breach of confidentiality, or (d) amounts owed for goods or services delivered.",
+   "fields": [
+    "cap_amount",
+    "indemnity_section"
+   ]
+  },
+  {
+   "id": "indemnity",
+   "title": "Indemnity (mutual, fault based)",
+   "text": "Each party will defend the other against claims brought by third parties, and pay resulting damages and reasonable legal costs, to the extent the claim is caused by its negligence, willful misconduct or breach of this Agreement. The party seeking cover must give prompt notice, let the other control the defense, and cooperate. No settlement that admits fault or imposes duties on the covered party may be made without its consent.",
+   "fields": []
+  },
+  {
+   "id": "confidentiality",
+   "title": "Confidentiality",
+   "text": "A party receiving confidential information will use it only for this Agreement and share it only with people who need it and are bound to protect it. This does not cover information that is public without breach, already known, independently developed, or properly received from someone else. If the law requires disclosure, the receiving party will give notice first where allowed. These duties last {{years}} years after this Agreement ends, and for trade secrets as long as they remain secret.",
+   "fields": [
+    "years"
+   ]
+  },
+  {
+   "id": "warranty",
+   "title": "Product warranty",
+   "text": "Seller promises that for {{months}} months after acceptance the goods will match the specifications in Exhibit {{exhibit}} and be free of defects in materials and workmanship. Seller will repair or replace defective goods at its cost, including shipping. If it can't do so within {{fix_days}} days, Buyer may return them for a full refund.",
+   "fields": [
+    "months",
+    "exhibit",
+    "fix_days"
+   ]
+  },
+  {
+   "id": "acceptance",
+   "title": "Inspection and acceptance",
+   "text": "Buyer has {{days}} days after delivery to test the goods against Exhibit {{exhibit}} and may reject any that do not match by written notice stating why. Use for testing is not acceptance.",
+   "fields": [
+    "days",
+    "exhibit"
+   ]
+  },
+  {
+   "id": "risk",
+   "title": "Delivery and risk",
+   "text": "Seller will deliver to {{place}}. Ownership and risk of loss pass to Buyer when the goods are unloaded there.",
+   "fields": [
+    "place"
+   ]
+  },
+  {
+   "id": "force_majeure",
+   "title": "Events outside control",
+   "text": "A party is excused for as long as an event it could not reasonably prevent or work around stops it from performing, if it gives prompt notice and tries to limit the effect. This does not excuse payment for things already delivered. If the event lasts more than {{days}} days, either party may end this Agreement.",
+   "fields": [
+    "days"
+   ]
+  },
+  {
+   "id": "ip",
+   "title": "Ownership of work",
+   "text": "Each party keeps what it owned before this Agreement. Once paid in full, {{provider}} assigns to {{customer}} its rights in the deliverables listed in Exhibit {{exhibit}}. {{provider}} keeps its general tools and know-how and gives {{customer}} a permanent, non-exclusive license to use any that are built into the deliverables.",
+   "fields": [
+    "provider",
+    "customer",
+    "exhibit"
+   ]
+  },
+  {
+   "id": "exclusivity",
+   "title": "Exclusivity with a performance test",
+   "text": "{{distributor}} is the only authorized distributor of the Products in {{territory}} while it buys at least {{minimum}} in each {{period}}. If it falls short, {{supplier}} may make the appointment non-exclusive on 30 days' notice. That is {{supplier}}'s only remedy for the shortfall.",
+   "fields": [
+    "distributor",
+    "territory",
+    "minimum",
+    "period",
+    "supplier"
+   ]
+  },
+  {
+   "id": "precedence",
+   "title": "Order of precedence",
+   "text": "If documents conflict, they rank in this order: (1) signed amendments, newest first, (2) this Agreement, (3) its exhibits, (4) accepted purchase orders. Printed terms on a purchase order, invoice or website do not apply.",
+   "fields": []
+  },
+  {
+   "id": "disputes",
+   "title": "Disputes",
+   "text": "The parties will first try to settle a dispute by a meeting between senior managers within {{days}} days of written notice. If that fails, either may bring a claim in the courts of {{venue}}, which have exclusive jurisdiction. The law of {{state}} applies, without its conflict of law rules. Either party may seek an urgent court order at any time.",
+   "fields": [
+    "days",
+    "venue",
+    "state"
+   ]
+  },
+  {
+   "id": "general",
+   "title": "General terms",
+   "text": "This Agreement and its exhibits are the whole agreement and replace earlier discussions on its subject. It can be changed only in a writing signed by both parties. A waiver must be in writing. If a term cannot be enforced, the rest stays in force. Neither party may transfer this Agreement without the other's written consent, not to be unreasonably withheld, except with a sale of substantially all of the related business. Notices must be in writing, sent by courier and email to the addresses below.",
+   "fields": []
+  }
+ ]
+}
