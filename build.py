@@ -6,7 +6,7 @@ root = pathlib.Path(__file__).parent
 read = lambda p: (root / p).read_text(encoding="utf-8")
 
 sample = "const SAMPLE_LEASE = " + json.dumps(read("tests/samples/lease.txt")) + ";"
-js = "\n'use strict';\n" + "\n".join([read("src/language.js"), read("src/rules.js"), read("src/situations.js"), read("src/model.js"), read("src/engine.js"), read("src/files.js"), read("src/monodesign.js"), sample, read("src/app.js")])
+js = "\n'use strict';\n" + "\n".join([read("src/language.js"), read("src/rules.js"), read("src/situations.js"), read("src/model.js"), read("src/engine.js"), read("src/files.js"), read("src/clauses.js"), read("src/writer.js"), read("src/monodesign.js"), sample, read("src/writing.js"), read("src/app.js")])
 assert "</script" not in js.lower()
 # Only this exact script may run; the page's security policy names its fingerprint.
 digest = "sha256-" + base64.b64encode(hashlib.sha256(js.encode()).digest()).decode()

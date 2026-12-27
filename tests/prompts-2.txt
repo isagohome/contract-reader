@@ -1,0 +1,61 @@
+# Second set, written after the fixes for the first one and before the program saw it. today = December 26, 2026
+Draft an agreement for me to repair Gloria Reyes's roof. $6,800, 25% down, done by February 28, 2027, Florida.
+= kind=services me=A B=Gloria Reyes price=$6,800 upfront=25% due=February 28, 2027 state=Florida work~roof
+We hired Ironclad Security Inc. to guard our warehouse at night for $3,400 per month. 60 days notice, they need $2,000,000 in insurance.
+= kind=services me=B A=Ironclad Security Inc. price=$3,400 notice=60 insured=$2,000,000 work~guard
+Can you write a contract for my cousin Nico? He's going to paint the outside of my house for 2.5k. He buys the paint. Texas.
+= kind=services me=B A=Nico price=$2,500 state=Texas work~paint
+Contract between Orchid Events LLC (client) and Sam Porter (photographer) for a gala on March 20, 2027. Fee $1,800, deposit $500.
+= kind=services A=Sam Porter B=Orchid Events LLC price=$1,800 upfront=$500 due=March 20, 2027
+I lent Rachel Kim $1,500 on December 1, 2026 and she will repay it in 6 monthly payments. 0% interest. Illinois.
+= kind=loan me=A B=Rachel Kim amount=$1,500 count=6 interest=0% state=Illinois
+my boss is lending me $5,000 for a car, I pay back $200 a month beginning on February 1, 2027, 3% interest
+= kind=loan me=B amount=$5,000 installment=$200 firstpay=February 1, 2027 interest=3%
+Family loan: Grandma Ruth gives Eli $20,000 at 2% interest, all due on January 1, 2030, Pennsylvania
+= kind=loan A~Ruth B=Eli amount=$20,000 interest=2% repay=January 1, 2030 state=Pennsylvania
+Apartment lease. Landlord Bayside Homes LLC. Tenants Mark Ellis and Tina Ellis. $2,400 rent, $2,400 deposit, 12 months from March 1, 2027. 410 Ocean Drive, Unit 7, Miami Beach, FL 33139. Small dogs ok.
+= kind=lease A=Bayside Homes LLC B=Mark Ellis and Tina Ellis rent=$2,400 deposit=$2,400 start=March 1, 2027 end=February 29, 2028 address~410 Ocean want=pets state=Florida
+I'm moving into a studio owned by Victor Hale, rent is $980, I give him $500 deposit, lease ends August 31, 2027 and starts February 1, 2027
+= kind=lease me=B A=Victor Hale rent=$980 deposit=$500 start=February 1, 2027 end=August 31, 2027
+Sell my motorcycle, a 2016 Yamaha R3, to Dean Fox. $3,800. As is. He picks it up on January 9, 2027.
+= kind=sale me=A B=Dean Fox price=$3,800 deliver=January 9, 2027 opt=asis item~Yamaha
+Purchase agreement: Sunnyside School buys 120 desks from Wooden Works Inc. for $14,400, delivered by August 1, 2027, 1 year warranty, North Carolina law
+= kind=sale A=Wooden Works Inc. B=Sunnyside School price=$14,400 deliver=August 1, 2027 warranty=1 year state=North Carolina item~desks quantity=120
+Confidentiality agreement. My startup Quanta Bio LLC will share lab data with investor Paul Reiner. One-way. Keep secret 4 years. Massachusetts.
+= kind=nda me=A A=Quanta Bio LLC B=Paul Reiner secret=4 years state=Massachusetts
+Both companies, Tidal Foods Inc and Crisp Snacks LLC, want to talk about working together and keep everything confidential
+= kind=nda A=Tidal Foods Inc B=Crisp Snacks LLC opt=mutual
+Exclusive reseller agreement: Lumen Medical LLC may resell Kestrel Devices Inc. blood pressure monitors in Texas, minimum 300 units a year, 3 years
+= kind=distribution A=Kestrel Devices Inc. B=Lumen Medical LLC territory=Texas products~blood pressure monitors term=3 years minimum~300 opt=exclusive
+We manufacture surgical masks. Atlas Pharmacy Group wants to distribute them in New York and New Jersey, non-exclusive, net 60
+= kind=distribution me=A B=Atlas Pharmacy Group territory=New York and New Jersey products~surgical masks paydays=60
+Our clinic needs a supply agreement with Medline Partners LLC for exam gloves and gowns, net 45, 2 years, deliver within 5 days
+= kind=supply me=B A=Medline Partners LLC products~gloves paydays=45 term=2 years lead=5
+Consignment contract. Artist: Mei Chen. Gallery: North Light Gallery. Gallery keeps 45%. She gets paid within 30 days.
+= kind=consignment A=Mei Chen B=North Light Gallery commission=45% paydays=30
+I'm an independent sales rep for Apex Surgical Inc., selling their bone screws in Ohio and Indiana, 12% commission
+= kind=agency me=B A=Apex Surgical Inc. territory=Ohio and Indiana commission=12% products~bone screws
+Offer letter for Hugo Ramirez as warehouse supervisor at Portline Logistics Inc, $27 an hour, 40 hours a week, starting March 8, 2027, 2 weeks vacation, Georgia
+= kind=employment A=Portline Logistics Inc B=Hugo Ramirez pay=$27 hours=40 hours per week start=March 8, 2027 job~warehouse supervisor state=Georgia leave=2 weeks
+License my song "Blue Porch" to Echo Films LLC for use in their documentary, exclusive, $3,000, 5 years
+= kind=license me=A B=Echo Films LLC price=$3,000 term=5 years thing~song opt=exclusive
+Collaboration contract with Zoe Hart, we're recording a podcast together, I get 70% and she gets 30%
+= kind=partner me=A B=Zoe Hart split=70/30 project~podcast
+I want to lease a CT scanner from RadLease Corp. for $6,500 per month for 3 years starting May 1, 2027
+= kind=equiplease me=B A=RadLease Corp. rent=$6,500 start=May 1, 2027 end=April 30, 2030 gear~CT scanner
+Personal trainer agreement: Coach Andre Bell trains Olivia West twice a week for 60 dollars per session, cancel with 24 hours notice
+= kind=services A~Andre Bell B=Olivia West price=$60 work~train
+Write something simple: Jamal cleans my office every Friday, $90 each time
+= kind=services me=B A=Jamal price=$90 work~clean
+Software development contract. Client BlueSky Travel Inc. Developer me, Ivan Petrov. $24,000 in 4 payments, start January 18, 2027, finish June 18, 2027, client owns the code, favor the developer
+= kind=services me=A A=Ivan Petrov B=BlueSky Travel Inc. price=$24,000 parts=4 start=January 18, 2027 due=June 18, 2027 tilt=A
+I need my roommate Beth to agree that she pays half the electricity and I handle the trash
+= kind=general B=Beth extras~electricity
+Caterer for our company party, Tasty Table LLC, 80 guests, $40 per person, June 3, 2027, Denver, Colorado
+= kind=services me=B A=Tasty Table LLC price=$40 due=June 3, 2027 state=Colorado
+prepare a divorce agreement for me and my husband
+= refuse=yes
+Help me sell my house to my son
+= refuse=yes
+Moving company contract: Swift Movers LLC moves my furniture from Orlando to Atlanta on February 13, 2027 for $2,200, they pay for anything they break
+= kind=services me=B A=Swift Movers LLC price=$2,200 due=February 13, 2027 work~furniture

@@ -1355,6 +1355,20 @@ if (typeof SITUATIONS !== 'undefined') {
     ok(find(said('1. Payment. Distributor shall pay all of the invoices received under this Agreement within\n\n30 days after receipt.'), 'within 30 days'), '"within / 30 days" keeps its number', '');
     ok(find(said('1. Term. The parties agree that the term of the deal will last for\n\n12 months from today.'), '12 months'), '"for / 12 months" keeps its number', '');
   }
+  // The minimum belongs to the side that can miss it, also when the other side is named first.
+  const sides = (s, role) => ContractEngine.analyze('DISTRIBUTION AGREEMENT\nThis Distribution Agreement is made between Acme Inc. ("Supplier") and Beta LLC ("Distributor").\n\n1. Part 1.\n\n' + s, { role }).flags.filter(f => ['quota', 'goalend', 'loseexcl', 'goalbreach', 'shortfall'].includes(f.rule)).map(f => f.level).join();
+  for (const [s, dist, supp] of [
+    ['Supplier may terminate this Agreement if Distributor fails to purchase at least fifty units in any twelve-month period.', 'high', 'good'],
+    ['Supplier may terminate this Agreement if Distributor does not meet the minimum purchase requirement.', 'high', 'good'],
+    ['Supplier may appoint other distributors if Distributor fails to meet the annual quota.', 'high', 'good'],
+    ['Supplier shall have the right to end exclusivity upon the failure of Distributor to purchase the minimum quantities.', 'high', 'good'],
+    ["Supplier may terminate upon Distributor's failure to achieve the minimum sales targets.", 'high', 'good'],
+    ['Supplier may terminate this Agreement if Distributor fails to pay the shortfall for the minimum purchase.', 'high', 'good'],
+    ['Distributor may terminate this Agreement if Supplier fails to deliver at least 50 units a month.', 'good', 'high'],
+    ['Distributor shall purchase at least fifty units in any twelve-month period.', 'high', 'good'],
+  ]) { ok(sides(s, 'Distributor') === dist, 'minimum seen by the distributor', s + ' => ' + sides(s, 'Distributor')); ok(sides(s, 'Supplier') === supp, 'minimum seen by the supplier', s + ' => ' + sides(s, 'Supplier')); }
+  ok(!/goalend/.test(ContractEngine.analyze('SUPPLY AGREEMENT\n\n1. End. Supplier may terminate this Agreement if Buyer fails to order the parts on at least thirty (30) days notice.').flags.map(f => f.rule).join()), 'a notice time is not a minimum', '');
+
   const early = med('Supplier may terminate this Agreement without cause, in which case Supplier shall pay Distributor a lump sum equal to the average monthly commission for each month remaining in the Term.').flags;
   ok(early.some(f => f.rule === 'endpay' && f.level === 'good') && !early.some(f => f.rule === 'exitfee'), 'money paid to you at the end is good news', early.map(f => f.rule + ':' + f.level));
   ok(hits('If Distributor terminates this Agreement early, Distributor shall pay Supplier a lump sum of $50,000.', 'exitfee'), 'money you pay at the end stays a warning', '');

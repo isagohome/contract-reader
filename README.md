@@ -4,8 +4,11 @@ Double-click **Contract Reader.html**. It opens in your browser and works offlin
 
 It reads PDF, Word (.docx) and text contracts and shows them in plain English next to the original wording, with warnings, key numbers, duties and missing items.
 
+It also writes contracts. Choose **Write a contract**, say what you need in your own words, and it picks the clauses, fills in your facts, and has the reader check the draft from both sides. Then ask for changes ("make the price $5,000", "add insurance") and save a Word file.
+
 - **Private:** contracts stay in the page's memory and are gone when you close it. The page's security policy makes the browser block its network requests.
 - **No online AI:** nothing is sent to any service. The warnings come from fixed rules in `src/`. On deals between companies, a word model (a support vector machine, 1 MB, trained on this computer) adds hints, always marked "A guess".
+- **Drafts are templates, not legal advice:** the wording is fixed text in `src/clauses.js` that **no lawyer has checked yet**. Unknown facts stay a visible [blank]. It does not write wills, family law papers, home sales, business sales, court papers or website terms.
 - **Limits:** English only. It cannot read scanned pages or locked PDFs. It can miss things and is not legal advice.
 
 ## Changing it
@@ -18,10 +21,17 @@ It reads PDF, Word (.docx) and text contracts and shows them in plain English ne
 | `src/engine.js` | Splitting, party detection, rewriting, facts |
 | `src/model.js` | Word weights for the hints. Made by `sh tests/svm-train.sh`, never edited by hand |
 | `src/files.js` | PDF and Word reading |
+| `src/clauses.js` | The wording of drafts: facts, clauses, the 14 kinds of contract, and what is refused. A lawyer can check this file alone |
+| `src/writer.js` | Understanding a request, building the draft, the check by the reader, follow-up changes, the Word file |
+| `src/writing.js` | The "Write a contract" screen |
 | `src/app.js`, `src/style.css`, `src/template.html` | The screen |
 | `src/monodesign.css`, `src/monodesign.js`, `src/icons.svg` | The look: colors, parts, charts and icons. Unchanged copies from the `/monodesign` skill (`~/.claude/skills/monodesign/assets`), so change them there and copy them back |
 
 After a change, run `python3 build.py` to rebuild the app and `./test.sh` to test it (macOS, nothing to install).
+
+How the writer uses the reader: every draft goes through `ContractEngine.analyze` once for each side. The usual protections (`EXPECTED`, `OFTEN`), contradictions, wrong section numbers and warnings it finds are shown next to the draft, and `STATE_LAW` decides what is said about bans on competing (left out under California law). `tests/writer.test.js` writes 196 contracts with random choices and fails when the reader misses a usual protection, finds a mistake or sees another kind of contract.
+
+`tests/writer-measure.js` scores how well requests are understood. The three sets `tests/prompts-*.txt` were written with their answers before the program saw them. First scores, in December 2026: 85%, 82% and 87% of the facts right, and 12, 12 and 18 of 30 requests without a mistake. The rules were then fixed with those requests, so today's higher scores on them say little about new ones. Write a new set for the next honest score.
 
 Some rules came from a clause list the owner of this project supplied in December 2026 (40 kinds of warning with sample sentences). Its search patterns were too broad for real contracts, so the ideas were rewritten and tried on 245 practice contracts before they were kept. The list says a lawyer has not reviewed it.
 

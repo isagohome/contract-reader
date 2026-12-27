@@ -432,6 +432,17 @@ const ContractEngine = (() => {
     if (pair && pair[1].toLowerCase() !== best.toLowerCase()) return 'both';
     return best ? whoIs(best, ctx) : 'unknown';
   }
+  // "Supplier may end this if Distributor fails to buy at least 50 units": the minimum is for Distributor, although Supplier is named first.
+  const MINIMUMS = new Set(['quota', 'loseexcl', 'goalbreach', 'shortfall']);
+  function missedBy(s, from, ctx) {
+    const min = /\b(?:minimums?|quotas?|targets?|goals?|at least|(?:not|no) (?:less|fewer) than|shortfall|deficien\w+|difference|units|milestones?)\b/i.exec(s.slice(from)); if (!min) return null;
+    const to = from + min.index, who = `(${ctx.partyAlt}|(?:either|each|neither) party|you|we)`, act = `(?:[\\w-]+ ){0,3}?`;
+    const re = new RegExp(`\\b${who},? (?:(?:shall|should|has|have|at any time|for any reason|otherwise|in any \\w+)[ ,]+){0,2}(?:fails?|failed|does not|do not|did not|has not|have not|is unable|are unable|falls? (?:short|below))\\b|\\b(?:failure|inability) (?:by|of|on the part of) (?:the )?${who}\\b|\\b(${ctx.partyAlt}|your|our)(?:'s?)? ${act}(?:failure|inability)\\b|\\bunless (?:the )?${who} ${act}(?:purchases?|buys?|sells?|orders?|meets?|achieves?|reaches?|takes?|attains?|satisf(?:y|ies))\\b`, 'gi');
+    let hit = null, m; while ((m = re.exec(s)) && m.index < to) hit = { at: m.index + m[0].length, name: m[1] || m[2] || m[3] || m[4] };
+    // Someone else's own duty between the two: "if Distributor fails to pay, Supplier shall sell at least ...".
+    if (!hit || to - hit.at > 200 || /[;]/.test(s.slice(hit.at, to)) || new RegExp(`\\b(?:${ctx.partyAlt}|you|we) (?:shall|will|must|may|agrees?|is|are)\\b`, 'i').test(s.slice(hit.at, to))) return null;
+    return whoIs(hit.name.replace(/^your$/i, 'you').replace(/^our$/i, 'we'), ctx);
+  }
   // Stricter: the party has to stand right before the verb, as in "Consignee shall reimburse".
   function directDoer(s, idx, ctx) {
     const m = new RegExp(`${NOT_OBJECT}\\b(${ctx.partyAlt}|you|we)(?: (?:hereby|also|expressly|knowingly|voluntarily|further))*(?: (?:shall|will|must|agrees? to))?(?: \\w+ly)?\\s+$`, 'i').exec(s.slice(0, idx));
@@ -697,7 +708,7 @@ const ContractEngine = (() => {
     quota: [
       [s => !/\b(?:minimums?|at least|(?:not|no) (?:less|fewer) than|quotas?|binding|firm|targets?|goals?|commit\w*|ensure|units|guarantee\w*|or more|fail\w* to (?:achieve|deliver|meet|reach)|deficienc\w+|shortfall)\b/i.test(s) || !/\b(?:purchas\w+|buy\w*|sell\w*|sales|sold|orders?|units?|royalt\w+|volumes?|quantit\w+|spend|expend|revenues?|pay\w*|shipments?|hours|performance|quotas?|impressions?|programs?|marketing|conferences?|locations?|billings?|products?|accounts|calls|visits|(?:sign up|recruit|open|place|install|appoint|secure|deploy)\w*\b[^.;]{0,80}\b(?:resellers?|dealers?|customers?|stores?|outlets?|(?:sub-?)?distributors?))\b/i.test(s), null],
       [s => /\bfirm orders?\b/i.test(s) && !/\b(?:minimum|at least|(?:not|no) less than|quota)\b/i.test(s), { level: 'medium', title: 'A firm order must be placed', why: 'A firm order cannot simply be taken back.', ask: 'How late can I still change the amount?' }],
-      [/\b(?:rule 144a|denominations?|net equity|net worth|prospectus|promissory notes?|the notes|interests tendered|minimum offering|of notes|face amount|following meanings?|marketing and promotional plans)\b/i, null],
+      [/\b(?:rule 144a|denominations?|net equity|net worth|prospectus|promissory notes?|the notes|interests tendered|minimum offering|minimum number of (?:the )?shares|of notes|face amount|following meanings?|marketing and promotional plans)\b/i, null],
       [/\b(?:applied|counts?|counted|credited)\b[^.;]{0,40}\b(?:to|towards?)\b/i, { level: 'read', title: 'What counts toward the minimum', why: 'Only what counts here helps you reach the minimum.' }],
       [/\bminimum (?:order|size|lot|batch)\b|\b(?:full lot|batch size)\b/i, { level: 'medium', title: 'Each order has a smallest size', why: 'You may have to buy more at once than you need.', ask: 'Can I place smaller orders, and at what extra cost?' }],
       [s => !/\b(?:shall|must|will|agrees?|commit\w*|required|obligat\w+|undertakes?|guarantee\w*|fail\w*|minimum (?:\w+ )?(?:purchase|sales|unit|annual|quarterly|quantit\w+|commitment)|performance goals?|targets?|units)\b/i.test(s), { level: 'medium' }],
@@ -816,7 +827,11 @@ const ContractEngine = (() => {
         const held = f.id === 'noliability' && new RegExp(`\\b(?:not|never|neither|nor)(?: to)? hold (?:the )?(${ctx.partyAlt}|you|us)\\b`, 'i').exec(s);
         // "Acme shall help, at Buyer's expense": Buyer pays, not Acme.
         const payer = (f.id === 'moveoutcost' || f.id === 'yourbill') && new RegExp(`\\bat (?:the )?(?:(${ctx.partyAlt})'s?|(your|our)) (?:(?:own|sole|reasonable) )*(?:cost|expense)`, 'i').exec(s.slice(m.index, m.index + m[0].length + 12)) || (f.id === 'moveoutcost' && new RegExp(`\\bat the (?:sole )?(?:expense|cost) of (?:the )?(${ctx.partyAlt})\\b()`, 'i').exec(s));
-        const who = payer ? whoIs((payer[1] || payer[2]).replace(/^your$/i, 'you').replace(/^our$/i, 'we'), ctx) : held ? whoIs(held[1], ctx) : duty ? whoIs(duty[1].replace(/^your$/i, 'you').replace(/^our$/i, 'we'), ctx) : alone ? whoIs(alone[1], ctx) : owner ? whoIs(owner[1].replace(/^your$/i, 'you').replace(/^our$/i, 'we'), ctx) : (f.direct ? directDoer : doerAt)(s, m.index + (v ? v.index : 0), ctx);
+        const missed = MINIMUMS.has(f.id) && missedBy(s, m.index, ctx);
+        const who = missed ? missed : payer ? whoIs((payer[1] || payer[2]).replace(/^your$/i, 'you').replace(/^our$/i, 'we'), ctx) : held ? whoIs(held[1], ctx) : duty ? whoIs(duty[1].replace(/^your$/i, 'you').replace(/^our$/i, 'we'), ctx) : alone ? whoIs(alone[1], ctx) : owner ? whoIs(owner[1].replace(/^your$/i, 'you').replace(/^our$/i, 'we'), ctx) : (f.direct ? directDoer : doerAt)(s, m.index + (v ? v.index : 0), ctx);
+        // The minimum of the other side is only good news if it is a real minimum, so the same noise filter applies.
+        if (missed && (CALM[f.id] || []).some(([when, then]) => then === null && (typeof when === 'function' ? when(s) : when.test(s)))) continue;
+        if (missed === 'you') r.yours = true;
         const own = OWN_CASE[f.id] && OWN_CASE[f.id]({ s, m, who, owner: owner ? who : '', ctx });
         if (own === null) continue;
         if (own) Object.assign(r, own);
@@ -874,7 +889,7 @@ const ContractEngine = (() => {
       else if (hits.length) out.push({ rule: 'net', level: real && hits.length > 1 ? 'high' : 'medium', title: hits[0].title, words: hits.map(h => `"${h.word}" (${h.means})`), why: '', ask: 'What is the worst that could happen to me because of this sentence?' });
     }
     if (ctx.hirer) for (const r of out) if (AGAINST_WORKER.includes(r.rule) && r.level !== 'good') Object.assign(r, { level: 'low', title: 'Mostly affects the other side: ' + r.title.charAt(0).toLowerCase() + r.title.slice(1), why: 'This is usually a concern for the side doing the work. They may ask you to change it.', ask: '' });
-    if (ctx.sellerSide) for (const r of out) if (AGAINST_BUYER.includes(r.rule) && r.level !== 'good') Object.assign(r, { level: 'low', title: 'Mostly affects the other side: ' + r.title.charAt(0).toLowerCase() + r.title.slice(1), why: 'This is usually a concern for the other side rather than you. They may ask you to change it.', ask: '' });
+    if (ctx.sellerSide) for (const r of out) if (AGAINST_BUYER.includes(r.rule) && r.level !== 'good' && !r.yours) Object.assign(r, { level: 'low', title: 'Mostly affects the other side: ' + r.title.charAt(0).toLowerCase() + r.title.slice(1), why: 'This is usually a concern for the other side rather than you. They may ask you to change it.', ask: '' });
     return out;
   }
   const simplifyNumbers = s => s.replace(RE_NUMPAIR, (m, w, u, c, d, p) => c + d + (p || /percent/i.test(u || '') ? '%' : ''));

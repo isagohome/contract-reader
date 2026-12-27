@@ -15,11 +15,14 @@
   function menu(title, ...items) { $('menu').replaceChildren(el('h2', {}, title), ...items.filter(Boolean)); }
   function startMenu() {
     const item = (name, text, onclick) => el('button', { class: 'm-nav', type: 'button', onclick }, icon(name), text);
-    menu('Open a contract', item('upload', 'Choose a file', () => $('file').click()), item('edit', 'Paste the text', () => $('paste').focus()), item('book', 'Example lease', () => $('sample').click()));
+    const read = $('writing').hidden;
+    menu(read ? 'Read a contract' : 'Write a contract', read && item('upload', 'Choose a file', () => $('file').click()), read && item('edit', 'Paste the text', () => $('paste').focus()), read && item('book', 'Example lease', () => $('sample').click()), item(read ? 'edit' : 'book', read ? 'Write a contract' : 'Read a contract', () => mode(read)), writer && writer.has() ? item('file', 'Back to my draft', () => writer.back()) : null);
   }
 
   function fail(msg) { $('error').replaceChildren(icon('alert'), el('span', {}, msg)); $('error').hidden = false; $('error').scrollIntoView({ block: 'nearest' }); }
-  function home() { doc = null; $('result').replaceChildren(); $('result').hidden = true; $('start').hidden = false; picked = ''; $('find').hidden = true; $('docname').textContent = 'Open a contract'; $('error').hidden = true; $('paste').value = $('search').value = ''; $('file').value = ''; startMenu(); toTop(); }
+  function mode(write) { $('reading').hidden = write; $('writing').hidden = !write; $('modeRead').setAttribute('aria-pressed', String(!write)); $('modeWrite').setAttribute('aria-pressed', String(write)); $('docname').textContent = write ? 'Write a contract' : 'Open a contract'; startMenu(); if (write && writer) writer.begin(); }
+  let writer = null; // the writing screen, made at the end of this file
+  function home(write) { doc = null; $('draft').hidden = true; $('result').replaceChildren(); $('result').hidden = true; $('start').hidden = false; picked = ''; $('find').hidden = true; $('error').hidden = true; $('paste').value = $('search').value = ''; $('file').value = ''; mode(write === true || (write !== false && !$('writing').hidden)); toTop(); }
 
   async function openFile(file) {
     if (!file) return;
@@ -37,7 +40,7 @@
   function open(name, text, warnings = []) {
     if (text.trim().split(/\s+/).length < 15) return fail('There is not enough text to read. Paste the full contract or choose a file.');
     doc = { name, text, warnings }; picked = '';
-    $('error').hidden = true; $('start').hidden = true; $('result').hidden = $('find').hidden = false;
+    $('error').hidden = true; $('start').hidden = $('draft').hidden = true; $('result').hidden = $('find').hidden = false;
     $('docname').textContent = name; $('search').value = '';
     render();
     toTop();
@@ -68,7 +71,7 @@
     const seen = new Set(), warn = text => el('p', { class: 'm-notice' }, icon('alert'), el('span', {}, text));
 
     const top = [
-      el('div', { class: 'm-title' }, el('h1', {}, a.type ? a.type.name : 'Your document'), el('button', { class: 'm-btn', type: 'button', onclick: home }, icon('plus'), 'Open another'), el('button', { class: 'm-btn primary', type: 'button', onclick: () => print() }, icon('print'), 'Print or save as PDF')),
+      el('div', { class: 'm-title' }, el('h1', {}, a.type ? a.type.name : 'Your document'), el('button', { class: 'm-btn', type: 'button', onclick: () => writer.has() && doc.draft ? writer.back() : home(false) }, icon(doc.draft ? 'edit' : 'plus'), doc.draft ? 'Back to my draft' : 'Open another'), el('button', { class: 'm-btn primary', type: 'button', onclick: () => print() }, icon('print'), 'Print or save as PDF')),
       el('p', { class: 'sub' }, a.title && a.title.toLowerCase() !== (a.type ? a.type.name : '').toLowerCase() ? a.title + '. ' : '', [a.parties.filter(p => p.name).map(p => `${p.name} (${p.role})`).join(' and '), `${a.words.toLocaleString()} words, about ${plural(a.minutes, 'minute')} to read in full`].filter(Boolean).join('. '), '.'),
       a.choices.length ? el('div', { class: 'who' }, el('span', {}, 'Which one are you?'), el('div', { class: 'm-seg', role: 'group', 'aria-label': 'Which one are you?' },
         a.choices.map(c => el('button', { type: 'button', 'aria-pressed': String(a.role === c), onclick: () => again(c) }, a.direct ? (c === 'You' ? 'The customer ("you")' : 'The company ("we")') : a.jobs[c] && a.jobs[c] !== c.toLowerCase() ? `${c} (${a.jobs[c]})` : c)),
@@ -214,7 +217,8 @@
   $('file').addEventListener('change', e => openFile(e.target.files[0]));
   $('go').addEventListener('click', () => open('Pasted text', $('paste').value));
   $('sample').addEventListener('click', () => open('Example lease', SAMPLE_LEASE));
-  $('home').addEventListener('click', home);
+  $('home').addEventListener('click', () => home());
+  $('modeRead').addEventListener('click', () => mode(false)); $('modeWrite').addEventListener('click', () => mode(true));
   $('main').addEventListener('scroll', spot, { passive: true }); addEventListener('scroll', spot, { passive: true });
   $('search').addEventListener('input', () => { filter(); if ($('search').value.trim()) $('clauses').scrollIntoView({ block: 'start', behavior: 'instant' }); });
   $('mod').textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? '\u2318' : 'Ctrl';
@@ -229,9 +233,10 @@
     undo = () => { closed.forEach(d => { d.open = false; }); dark(wasDark); undo = () => {}; };
   });
   addEventListener('afterprint', () => undo());
+  writer = WritingScreen({ $, el, icon, tray, pill, plural, menu, toTop, home, openReader: (name, text) => { open(name, text); doc.draft = true; render(); } });
   startMenu();
   // Dropping a file anywhere works, and never makes the browser navigate away.
   addEventListener('dragover', e => { e.preventDefault(); $('drop').classList.add('over'); });
   addEventListener('dragleave', () => $('drop').classList.remove('over'));
-  addEventListener('drop', e => { e.preventDefault(); $('drop').classList.remove('over'); if (e.dataTransfer.files[0]) { if (doc) home(); openFile(e.dataTransfer.files[0]); } });
+  addEventListener('drop', e => { e.preventDefault(); $('drop').classList.remove('over'); if (e.dataTransfer.files[0]) { if (doc || !$('draft').hidden || !$('writing').hidden) home(false); openFile(e.dataTransfer.files[0]); } });
 })();

@@ -1,6 +1,17 @@
 # Drafting contracts without AI: what is needed
 
-Status: a plan only. Nothing here is built yet.
+Status: a first version was built on December 26, 2026 (`src/clauses.js`, `src/writer.js`, `src/writing.js`). At the owner's request it starts from a sentence in your own words instead of a list of questions, and covers 14 kinds of contract at once.
+
+**Built:** understanding a request, choosing and filling clauses, numbering, asking for what is missing, a balance in favor of either side, a check by the reader from both sides, changes by asking, Undo, printing and a Word file.
+
+**Still open, most important first:**
+
+- [ ] **A lawyer reads `src/clauses.js`.** Until then the drafts are starting points, and the program says so.
+- [ ] State rules for home leases, loans and jobs (deposits, notice, interest limits, wages). Today the draft only says that such rules win and must be checked.
+- [ ] Saving the answers, to continue later
+- [ ] Notes on when a notary or witnesses are needed
+
+The rest of this file is the original plan. Its check marks were not updated.
 
 ## Rules that do not change
 

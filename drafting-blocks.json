@@ -1,5 +1,5 @@
 {
- "note": "Starter clauses from the owner's clause pack, December 2026. Not used by Contract Reader. No lawyer has checked them.",
+ "note": "Starter clauses from the owner's clause pack, December 2026. The writer's clauses marked `pack` in src/clauses.js started from these, reworded. This file itself is not read by the program. No lawyer has checked them.",
  "blocks": [
   {
    "id": "payment",

@@ -1,0 +1,61 @@
+# Third set, written after the fixes for the second one and before the program saw it. Only for scoring. today = December 26, 2026
+Need a contract asap: Ray Dominguez is fixing my car's transmission, $950, half before and half after, ready by January 8, 2027
+= kind=services me=B A=Ray Dominguez price=$950 due=January 8, 2027 work~transmission
+I do bookkeeping for small shops. Make an agreement with Corner Bakes LLC, $350 a month, starts January 4, 2027, either of us can stop with 30 days notice
+= kind=services me=A B=Corner Bakes LLC price=$350 start=January 4, 2027 notice=30 work~bookkeeping
+Agreement with Dr. Nadia Rahman, who will read X-rays for our imaging center. $35 per scan, paid within 20 days. Florida law.
+= kind=services me=B A=Dr. Nadia Rahman price=$35 paydays=20 state=Florida work~x-rays
+Website maintenance contract, I charge Old Town Books $120 monthly, I will answer within 2 business days
+= kind=services me=A B=Old Town Books price=$120 work~website maintenance
+Interpreter for a hospital conference on April 9, 2027: Lena Ortiz, $90/hour, Boston, Massachusetts
+= kind=services A=Lena Ortiz rate=$90 state=Massachusetts
+Lending agreement. Me: Tom Reed. I give my nephew Josh $3,500, he returns $350 every month from March 15, 2027, no interest
+= kind=loan me=A A=Tom Reed B=Josh amount=$3,500 installment=$350 interest=0% firstpay=March 15, 2027
+Beth Alvarez needs to borrow $10,000 from Coastal Credit Partners LLC at 7.5% interest over 5 years, first payment on April 1, 2027, secured by her boat
+= kind=loan A=Coastal Credit Partners LLC B=Beth Alvarez amount=$10,000 interest=7.5% firstpay=April 1, 2027 security~boat
+Room for rent in my house. Tenant Dylan Cho, $600/month, utilities included, starts February 1, 2027, 6 months, no smoking, Oregon
+= kind=lease me=A B=Dylan Cho rent=$600 start=February 1, 2027 end=July 31, 2027 state=Oregon want=smoking
+Lease for 9 Birch Lane, Albany, NY 12207. Owner: Hudson Rentals LLC. Renter: Imani Brown. $1,700 a month, $1,700 security deposit, June 1, 2027 through May 31, 2028, no pets
+= kind=lease A=Hudson Rentals LLC B=Imani Brown rent=$1,700 deposit=$1,700 start=June 1, 2027 end=May 31, 2028 state=New York opt=nopets
+I'm buying a used 2015 Toyota Corolla from Luis Vega for $8,200. Georgia law. I pick it up on January 16, 2027.
+= kind=sale me=B A=Luis Vega price=$8,200 state=Georgia deliver=January 16, 2027 item~Corolla
+Harbor Clinic sells its old ultrasound machine to Dr. Ian Webb for $6,000, as is, no warranty
+= kind=sale A=Harbor Clinic B=Dr. Ian Webb price=$6,000 item~ultrasound opt=asis
+sale contract for 300 custom t-shirts, buyer is Ridge Running Club, seller is me, $2,700, 50% up front, deliver by May 10, 2027
+= kind=sale me=A B=Ridge Running Club price=$2,700 upfront=50% deliver=May 10, 2027 quantity=300 item~t-shirts
+My employee Grace will learn our trade secrets. I need her to keep them private for 5 years. Virginia
+= kind=nda me=A B=Grace secret=5 years state=Virginia
+Two-way NDA for talks about a joint product between Fennel Tech Inc. and Moss Robotics LLC, Colorado law, 3 years
+= kind=nda A=Fennel Tech Inc. B=Moss Robotics LLC secret=3 years state=Colorado opt=mutual
+I'm a distributor. I will sell Helix Implants Inc. spinal screws in Florida, Georgia and Alabama. Exclusive. 3 years. They ship within 10 days.
+= kind=distribution me=B A=Helix Implants Inc. territory=Florida, Georgia and Alabama products~spinal screws term=3 years lead=10 opt=exclusive
+Dealer agreement: Cobalt Bikes Inc. appoints Peak Cycles LLC to sell its e-bikes in Utah, at least 40 bikes per year, net 30
+= kind=distribution A=Cobalt Bikes Inc. B=Peak Cycles LLC territory=Utah products~e-bikes paydays=30 minimum~40
+Our restaurant buys coffee beans from Alto Roasters LLC every month, pay in 14 days, 1 year deal, prices can go up 2% at most
+= kind=supply me=B A=Alto Roasters LLC products~coffee beans paydays=14 term=1 year
+Rosie's Vintage Shop will sell my grandmother's furniture and keep 30 percent. Paid to me within 15 days.
+= kind=consignment me=A B=Rosie's Vintage Shop commission=30% paydays=15 item~furniture
+I pay commission of 15% to Marcus Lee when he brings solar panel customers in Arizona. Sales rep contract, 45 days notice.
+= kind=agency me=A B=Marcus Lee commission=15% territory=Arizona notice=45
+Employment agreement: Willow Dental PLLC hires Karen Ito as dental hygienist, $46 per hour, 32 hours per week, from April 5, 2027, 12 days of paid leave, Washington
+= kind=employment A=Willow Dental PLLC B=Karen Ito pay=$46 hours=32 hours per week start=April 5, 2027 job~dental hygienist state=Washington
+Let Summit Gym use my logo design on their shirts, $400, 2 years, non exclusive, they must credit me
+= kind=license me=A B=Summit Gym price=$400 term=2 years thing~logo opt=credit
+Joint project with Priya Nair: we develop a cooking course together, profits 55/45
+= kind=partner B=Priya Nair split=55/45 project~cooking course
+We rent a trailer from Dixon Rentals for $75 a day, January 11, 2027 to January 14, 2027, deposit $200
+= kind=equiplease me=B A=Dixon Rentals rent=$75 deposit=$200 start=January 11, 2027 end=January 14, 2027 gear~trailer
+Hire Omar as a personal chef, he cooks dinner for my family 3 nights a week, $450 per week, he can't smoke in the kitchen
+= kind=services me=B A=Omar price=$450
+Agreement: my neighbor Phil can use my pool on weekends and he has to clean it every Sunday
+= kind=general B=Phil extras~clean
+Construction contract. Homeowner Alice Grant. Contractor Bedrock Homes Inc. New garage, $42,000, 4 payments, start March 1, 2027, finish July 30, 2027, 1 year warranty, mediation first, favor the homeowner, Florida
+= kind=services A=Bedrock Homes Inc. B=Alice Grant price=$42,000 parts=4 start=March 1, 2027 due=July 30, 2027 warranty=1 year state=Florida tilt=B opt=mediation work~garage
+Independent contractor agreement, Stellar Marketing LLC hires Finn Doyle for social media posts, $1,500 per month, he can't work for competitors for 6 months after, California
+= kind=services A=Finn Doyle B=Stellar Marketing LLC price=$1,500 state=California want=exclusive2 work~social media
+Power of attorney for my dad
+= refuse=yes
+Contract to buy a plot of land from my uncle
+= refuse=yes
+Write a contract for Zoe Kim to film our product launch on February 25, 2027 for $1,100, she must deliver the edited video within 10 days
+= kind=services me=B A=Zoe Kim price=$1,100 work~film

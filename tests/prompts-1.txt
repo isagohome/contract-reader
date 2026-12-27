@@ -1,0 +1,61 @@
+# Requests and their right answers, written before the program saw them. today = December 26, 2026
+I'm a plumber. Contract with Susan Wells to replace the pipes in her basement for $3,200, one third up front. Ohio.
+= kind=services me=A B=Susan Wells price=$3,200 state=Ohio work~pipes
+I am hiring Tyler Brooks to build a deck behind my house. He gets $7,500, $2,500 before he starts. Finish by May 1, 2027.
+= kind=services me=B A=Tyler Brooks price=$7,500 upfront=$2,500 due=May 1, 2027 work~deck
+Please write a consulting agreement between Vertex Partners LLC and Dana Cole. Dana will advise on hospital purchasing at $200 an hour. Net 30.
+= kind=services A=Dana Cole B=Vertex Partners LLC rate=$200 paydays=30 work~hospital purchasing
+My sister Ana is borrowing 2500 dollars from me. No interest. She pays it all back by December 31, 2027.
+= kind=loan me=A B=Ana amount=$2,500 interest=0% repay=December 31, 2027
+Loan agreement: lender Michael Tran, borrower Sofia Diaz, $12,000 at 6% a year, 36 monthly payments, first payment March 1, 2027, New Jersey law
+= kind=loan A=Michael Tran B=Sofia Diaz amount=$12,000 interest=6% count=36 firstpay=March 1, 2027 state=New Jersey
+I need a lease. I'm the landlord, tenant is Omar Haddad, house at 88 Pine Avenue, Tampa, FL 33602, rent 2,100 per month, deposit 2,100, from April 1, 2027 to March 31, 2028
+= kind=lease me=A B=Omar Haddad rent=$2,100 deposit=$2,100 start=April 1, 2027 end=March 31, 2028 state=Florida address~88 Pine
+We want to rent a room from Judy Park for $650 a month, month to month, starting January 15, 2027
+= kind=lease me=B A=Judy Park rent=$650 start=January 15, 2027
+I want to buy a used piano from Helen Moss for $1,100. She delivers it to my house by January 20, 2027. Georgia.
+= kind=sale me=B A=Helen Moss price=$1,100 deliver=January 20, 2027 state=Georgia item~piano
+Bill of sale: Kurt Lang sells a 2012 Ford F-150 to Nina Patel for $11,000, as is. Arizona law.
+= kind=sale A=Kurt Lang B=Nina Patel price=$11,000 state=Arizona item~F-150 opt=asis
+NDA, mutual, between Helio Labs Inc. and Brightwave Corp. to explore a merger of our apps. 2 years. Delaware law.
+= kind=nda A=Helio Labs Inc. B=Brightwave Corp. secret=2 years state=Delaware opt=mutual
+I'm going to show my recipe book to Chef Marco Bell and he can't share it with anyone
+= kind=nda me=A B~Marco Bell
+Distribution agreement so that Pacific Med Supply can sell our wound dressings in California and Nevada. Not exclusive. 1 year. Net 30.
+= kind=distribution me=A B=Pacific Med Supply territory=California and Nevada products~wound dressings paydays=30
+We are a distributor. OrthoTech GmbH will supply us with knee braces for resale in Florida, exclusive, at least $100,000 per year, 90 days notice
+= kind=distribution me=B A=OrthoTech GmbH territory=Florida products~knee braces notice=90 minimum~100,000 opt=exclusive
+Supply contract: Green Valley Farms supplies Bella Trattoria with fresh vegetables every week, payment within 7 days, 6 months
+= kind=supply A=Green Valley Farms B=Bella Trattoria paydays=7 products~vegetables term=6 months
+I sell handmade jewelry. Boutique Luna will show it in their shop and keep 35% of each sale
+= kind=consignment me=A B=Boutique Luna commission=35% item~jewelry
+Hire a sales rep, Jake Moore, to sell our hearing aids in Virginia. 8% commission. 30 days notice.
+= kind=agency me=A B=Jake Moore commission=8% territory=Virginia notice=30 products~hearing aids
+Job contract for Priya Shah, office manager, $52,000 per year, full time, starts February 1, 2027, 15 days vacation. Our company is Lakeview Imaging LLC. Florida.
+= kind=employment me=A A=Lakeview Imaging LLC B=Priya Shah pay=$52,000 start=February 1, 2027 job~office manager state=Florida
+I took a photo of a sunset. Give Horizon Travel permission to use it on their website for one year for $250
+= kind=license me=A B=Horizon Travel price=$250 term=1 year
+My friend Leo and I are opening a coffee cart together and split everything 50/50
+= kind=partner B=Leo split=50/50 project~coffee cart
+Rent out our forklift to Harris Lumber Co. for $400 a week from January 11, 2027 to February 5, 2027
+= kind=equiplease me=A B~Harris Lumber rent=$400 start=January 11, 2027 end=February 5, 2027 gear~forklift
+contract for my babysitter kelly, 18 dollars an hour, watch my two kids on fridays
+= kind=services me=B rate=$18 work~kids
+DJ contract for my wedding on August 14, 2027 in Austin, Texas. DJ is Rico Vega, $1,500, $300 deposit
+= kind=services me=B A=Rico Vega price=$1,500 upfront=$300 state=Texas
+write a contract, i will tutor sam lee in math for $40 per hour twice a week
+= kind=services me=A rate=$40 work~math
+I'll write 10 blog articles for Cedar Yoga Studio at $150 each, due by March 31, 2027. They own the copyright.
+= kind=services me=A B=Cedar Yoga Studio due=March 31, 2027 work~blog articles
+Landscaping agreement. Client: Hilltop HOA. Contractor: Evergreen Lawn LLC. $900 per month, 12 months, 30 days notice, they must have $1,000,000 insurance
+= kind=services A=Evergreen Lawn LLC B=Hilltop HOA price=$900 notice=30 insured=$1,000,000 want=insurance
+I'm selling my old laptop to a guy named Trevor for 350 bucks, he picks it up Saturday
+= kind=sale me=A B=Trevor price=$350 deliver=January 2, 2027 opt=pickup item~laptop
+Make a promissory note. I owe Frank Olsen $4,000 and I'll pay $400 per month starting February 15, 2027
+= kind=loan me=B A=Frank Olsen amount=$4,000 installment=$400 firstpay=February 15, 2027
+We need an agreement with our neighbor Carl: he mows our lawn and we let him park his boat in our driveway
+= kind=general B=Carl extras~mow
+Clinic wants to buy an MRI scanner from Magnetix Inc. for $480,000, delivered by June 30, 2027 with a 2 year warranty, Texas
+= kind=sale A=Magnetix Inc. price=$480,000 deliver=June 30, 2027 warranty=2 years state=Texas item~MRI
+Freelancer agreement protecting me. I'm Joy Lin, I edit videos for Nomad Media LLC, $2,000 a month, 14 days notice, they pay within 10 days
+= kind=services me=A A=Joy Lin B=Nomad Media LLC price=$2,000 notice=14 paydays=10 tilt=A work~videos

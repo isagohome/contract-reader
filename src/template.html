@@ -25,6 +25,8 @@
   </div>
 
   <div id="start" class="m-page">
+    <div class="who"><div class="m-seg" role="group" aria-label="What do you want to do?"><button id="modeRead" type="button" aria-pressed="true">Read a contract</button><button id="modeWrite" type="button" aria-pressed="false">Write a contract</button></div></div>
+    <div id="reading" class="stack">
     <div class="m-title"><h1>Read your contract in plain English</h1><button id="sample" class="m-btn" type="button">Try an example lease</button></div>
     <p class="lead">Open a contract to see what it says, what to watch out for, and what to ask before you sign. It is read on this device and never sent anywhere.</p>
     <p id="error" class="m-notice bad" role="alert" hidden></p>
@@ -44,9 +46,25 @@
       </section>
     </div>
     <p class="fine">Contract Reader follows fixed rules written by people. On business deals, a word-matching model that runs on this device adds a few hints, marked as guesses, and tones down warnings that do not seem to fit. No online AI service is used. It can miss things or get them wrong, and it is not legal advice. For anything expensive or hard to undo, ask a lawyer or a free legal aid service.</p>
+    </div>
+    <div id="writing" class="stack" hidden>
+    <div class="m-title"><h1>Write a contract from your own words</h1></div>
+    <p class="lead">Say who it is between, what it is about, the price and the dates. I pick the clauses, fill in your facts and check the draft with the same reader that checks other people's contracts.</p>
+    <p id="asked" class="m-notice bad" role="alert" hidden></p>
+    <section class="m-tray">
+      <div class="m-head"><h2 class="m-label"><label for="prompt">What do you need?</label></h2></div>
+      <div class="m-well pastebox"><textarea id="prompt" class="m-input" rows="6" placeholder="I'm hiring Bob Stone to paint my kitchen for $1,200, half now and half when it is done. He brings his own paint."></textarea><button id="write" class="m-btn primary" type="button">Write the contract</button></div>
+    </section>
+    <section class="m-tray">
+      <div class="m-head"><h2 class="m-label">Start from an example</h2></div>
+      <div class="m-well"><div id="ideas" class="choose"></div></div>
+    </section>
+    <p class="fine">I can write these kinds: <span id="kinds"></span>, and simple agreements in your own words. The wording comes from fixed templates, not from an online AI service, and nothing leaves this device. No lawyer has checked the templates yet. For homes, jobs, large amounts or medical products, have a lawyer read the draft before anyone signs.</p>
+    </div>
   </div>
 
   <div id="result" class="m-page" hidden></div>
+  <div id="draft" class="m-page" hidden></div>
 </main>
 </div>
 <noscript><p>Contract Reader needs JavaScript turned on. It still never connects to the internet.</p></noscript>
